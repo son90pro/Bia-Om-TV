@@ -1,36 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="FC Tokyo vs Kawasaki Frontale" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-tokyo-2988" group-title="Bia Ôm TV",16:30 04/12 ⚽ FC Tokyo vs Kawasaki Frontale (SAPPHIRE) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MTkxODE6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnRlZDJoOTI1c3Rna3ExdW5rdjcwOGlrag.flv
-#EXTINF:-1 tvg-id="" tvg-name="FC Tokyo vs Kawasaki Frontale" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-tokyo-2988" group-title="Bia Ôm TV",16:30 04/12 ⚽ FC Tokyo vs Kawasaki Frontale (SAPPHIRE) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MTkxODE6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnRlZDJoOTI1c3Rna3ExdW5rdjcwOGlrag/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FC Tokyo vs Kawasaki Frontale" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-tokyo-2988" group-title="Bia Ôm TV",16:30 04/12 ⚽ FC Tokyo vs Kawasaki Frontale (ASAHI) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MTkxODE6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om9lYzV0YWMxb2x4aWJudDM4dTdmYXZyOA.flv
-#EXTINF:-1 tvg-id="" tvg-name="FC Tokyo vs Kawasaki Frontale" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-tokyo-2988" group-title="Bia Ôm TV",16:30 04/12 ⚽ FC Tokyo vs Kawasaki Frontale (ASAHI) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MTkxODE6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om9lYzV0YWMxb2x4aWJudDM4dTdmYXZyOA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Công an TP.Hồ Chí Minh vs Thép Xanh Nam Định" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cong-an-tpho-chi-minh-13369" group-title="Bia Ôm TV",18:00 04/12 ⚽ Công an TP.Hồ Chí Minh vs Thép Xanh Nam Định (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4NzI5NTg6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnhmcmcwenQ5NHE3MWFoYmdxaW1oMGczbQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Công an TP.Hồ Chí Minh vs Thép Xanh Nam Định" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cong-an-tpho-chi-minh-13369" group-title="Bia Ôm TV",18:00 04/12 ⚽ Công an TP.Hồ Chí Minh vs Thép Xanh Nam Định (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4NzI5NTg6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnhmcmcwenQ5NHE3MWFoYmdxaW1oMGczbQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Bhayangkara vs Persija" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bhayangkara-5631" group-title="Bia Ôm TV",19:00 04/12 ⚽ Bhayangkara vs Persija (TÔM CHIÊN) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM1ODQ6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onozb29pMHc1emUyZHlmaHZycWlzdXZkYQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Bhayangkara vs Persija" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bhayangkara-5631" group-title="Bia Ôm TV",19:00 04/12 ⚽ Bhayangkara vs Persija (TÔM CHIÊN) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM1ODQ6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onozb29pMHc1emUyZHlmaHZycWlzdXZkYQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Dewa United vs Madura United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/dewa-united-259106" group-title="Bia Ôm TV",19:00 04/12 ⚽ Dewa United vs Madura United (SAPPORO) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM1ODU6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmt6M2h1bnFkNnQ5ZW5ydGdtbmZkcHRjbg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Dewa United vs Madura United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/dewa-united-259106" group-title="Bia Ôm TV",19:00 04/12 ⚽ Dewa United vs Madura United (SAPPORO) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM1ODU6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmt6M2h1bnFkNnQ5ZW5ydGdtbmZkcHRjbg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="NEOM SC vs Al Kholood" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/neom-sc-17730" group-title="Bia Ôm TV",19:40 04/12 ⚽ NEOM SC vs Al Kholood (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Nzg3ODM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnFhMDlwbm1obXh1YW9qN3YxbWF4NnFmdQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="NEOM SC vs Al Kholood" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/neom-sc-17730" group-title="Bia Ôm TV",19:40 04/12 ⚽ NEOM SC vs Al Kholood (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Nzg3ODM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnFhMDlwbm1obXh1YW9qN3YxbWF4NnFmdQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="NEOM SC vs Al Kholood" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/neom-sc-17730" group-title="Bia Ôm TV",19:40 04/12 ⚽ NEOM SC vs Al Kholood (333) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Nzg3ODM6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2Om4zYmhnODZ0dmgwb3FxNXI3MmVyMmp4NA.flv
-#EXTINF:-1 tvg-id="" tvg-name="NEOM SC vs Al Kholood" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/neom-sc-17730" group-title="Bia Ôm TV",19:40 04/12 ⚽ NEOM SC vs Al Kholood (333) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Nzg3ODM6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2Om4zYmhnODZ0dmgwb3FxNXI3MmVyMmp4NA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Al Khaleej vs Al Ittihad" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-khaleej-12216" group-title="Bia Ôm TV",19:55 04/12 ⚽ Al Khaleej vs Al Ittihad (NEM NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Nzg3OTI6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmY1am9sODlqaTJ4Z2VjbXRiaDBqaDQ2eA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Al Khaleej vs Al Ittihad" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-khaleej-12216" group-title="Bia Ôm TV",19:55 04/12 ⚽ Al Khaleej vs Al Ittihad (NEM NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Nzg3OTI6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmY1am9sODlqaTJ4Z2VjbXRiaDBqaDQ2eA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Al Ahli vs Al Faisaly" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ahli-9908" group-title="Bia Ôm TV",22:15 04/12 ⚽ Al Ahli vs Al Faisaly (Vịt Nướng) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3Nzg3OTk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmh5eXBiMXNmdjhmcGF6NmJubnp6dXZqMg.flv
 #EXTINF:-1 tvg-id="" tvg-name="Al Ahli vs Al Faisaly" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ahli-9908" group-title="Bia Ôm TV",22:15 04/12 ⚽ Al Ahli vs Al Faisaly (Vịt Nướng) [hls]
