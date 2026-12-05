@@ -1,40 +1,8 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Western Sydney Wanderers vs Perth Glory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/western-sydney-wanderers-1264" group-title="Bia Ôm TV",15:40 05/12 ⚽ Western Sydney Wanderers vs Perth Glory (ASAHI) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3OTA6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnEwajRkMXg0Y3lkYThpeGdqNndwejg0ZA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Western Sydney Wanderers vs Perth Glory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/western-sydney-wanderers-1264" group-title="Bia Ôm TV",15:40 05/12 ⚽ Western Sydney Wanderers vs Perth Glory (ASAHI) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3OTA6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnEwajRkMXg0Y3lkYThpeGdqNndwejg0ZA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Hoàng Anh Gia Lai vs Trường Tươi Đồng Nai" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hoang-anh-gia-lai-2847" group-title="Bia Ôm TV",17:00 05/12 ⚽ Hoàng Anh Gia Lai vs Trường Tươi Đồng Nai (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4NzI5NTk6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOndnZ2p2aG9ucWhwd2ZtcDVneGt1NTlhYg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Hoàng Anh Gia Lai vs Trường Tươi Đồng Nai" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hoang-anh-gia-lai-2847" group-title="Bia Ôm TV",17:00 05/12 ⚽ Hoàng Anh Gia Lai vs Trường Tươi Đồng Nai (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4NzI5NTk6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOndnZ2p2aG9ucWhwd2ZtcDVneGt1NTlhYg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Bắc Ninh vs Hồng Lĩnh Hà Tĩnh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bac-ninh-272273" group-title="Bia Ôm TV",18:00 05/12 ⚽ Bắc Ninh vs Hồng Lĩnh Hà Tĩnh (TIGER) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4NzI5NjA6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmxpZ2lsbHE2ZHJ1cmx0ZXppaTVxb3d4dA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Bắc Ninh vs Hồng Lĩnh Hà Tĩnh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bac-ninh-272273" group-title="Bia Ôm TV",18:00 05/12 ⚽ Bắc Ninh vs Hồng Lĩnh Hà Tĩnh (TIGER) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4NzI5NjA6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmxpZ2lsbHE2ZHJ1cmx0ZXppaTVxb3d4dA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Chelsea vs Liverpool" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/chelsea-18" group-title="Bia Ôm TV",19:30 05/12 ⚽ Chelsea vs Liverpool (SAPPORO) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwNzA6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOml1dWNrMm1sdDlnYWQxeXR4dmNxNGRvMA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Chelsea vs Liverpool" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/chelsea-18" group-title="Bia Ôm TV",19:30 05/12 ⚽ Chelsea vs Liverpool (SAPPORO) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNzA6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOml1dWNrMm1sdDlnYWQxeXR4dmNxNGRvMA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Chelsea vs Liverpool" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/chelsea-18" group-title="Bia Ôm TV",19:30 05/12 ⚽ Chelsea vs Liverpool (NEM NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwNzA6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmZ2aWFjZ2x3bGo4bXVleW5tOG0zM2xhcA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Chelsea vs Liverpool" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/chelsea-18" group-title="Bia Ôm TV",19:30 05/12 ⚽ Chelsea vs Liverpool (NEM NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNzA6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmZ2aWFjZ2x3bGo4bXVleW5tOG0zM2xhcA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Chelsea vs Liverpool" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/chelsea-18" group-title="Bia Ôm TV",19:30 05/12 ⚽ Chelsea vs Liverpool (333) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwNzA6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OnFsYzh5cTlxeTJjdWRndTM2b3A5d2cwMA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Chelsea vs Liverpool" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/chelsea-18" group-title="Bia Ôm TV",19:30 05/12 ⚽ Chelsea vs Liverpool (333) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNzA6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OnFsYzh5cTlxeTJjdWRndTM2b3A5d2cwMA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Racing Santander vs Deportivo La Coruña" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/racing-santander-9818" group-title="Bia Ôm TV",20:00 05/12 ⚽ Racing Santander vs Deportivo La Coruña (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MzI1OTY6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmpuZGhpMDF4emZvdmw5M2s1bmJ2Z2J6bQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Racing Santander vs Deportivo La Coruña" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/racing-santander-9818" group-title="Bia Ôm TV",20:00 05/12 ⚽ Racing Santander vs Deportivo La Coruña (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MzI1OTY6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmpuZGhpMDF4emZvdmw5M2s1bmJ2Z2J6bQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Monza vs Como" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/monza-1628" group-title="Bia Ôm TV",21:00 05/12 ⚽ Monza vs Como (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MTM0ODA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm94end1dGVucDl5Y3B4Z3NkZTRzNWg4cg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Monza vs Como" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/monza-1628" group-title="Bia Ôm TV",21:00 05/12 ⚽ Monza vs Como (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MTM0ODA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm94end1dGVucDl5Y3B4Z3NkZTRzNWg4cg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Bayer Leverkusen vs Borussia Mönchengladbach" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bayer-04-leverkusen-3321" group-title="Bia Ôm TV",21:30 05/12 ⚽ Bayer Leverkusen vs Borussia Mönchengladbach (TÔM CHIÊN) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MzUwOTY6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmR4Z2k5MzR6aTZpdWp2czVyZDZ5cnFydw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Bayer Leverkusen vs Borussia Mönchengladbach" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bayer-04-leverkusen-3321" group-title="Bia Ôm TV",21:30 05/12 ⚽ Bayer Leverkusen vs Borussia Mönchengladbach (TÔM CHIÊN) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MzUwOTY6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmR4Z2k5MzR6aTZpdWp2czVyZDZ5cnFydw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs Coventry City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",22:00 05/12 ⚽ Manchester United vs Coventry City (HÀU NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjIwNjc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnNhMDIwanhwYThmemNncHZteHN4bzM0eg.flv
+#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs Coventry City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",22:00 05/12 ⚽ Manchester United vs Coventry City (HÀU NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNjc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnNhMDIwanhwYThmemNncHZteHN4bzM0eg/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="AFC Bournemouth vs Hull City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/afc-bournemouth-52" group-title="Bia Ôm TV",22:00 05/12 ⚽ AFC Bournemouth vs Hull City (Lẩu Ếch) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MjIwNzM6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnY3eGUycG8wNzV6bTJkajFrMnp4cmp0NA.flv
 #EXTINF:-1 tvg-id="" tvg-name="AFC Bournemouth vs Hull City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/afc-bournemouth-52" group-title="Bia Ôm TV",22:00 05/12 ⚽ AFC Bournemouth vs Hull City (Lẩu Ếch) [hls]
@@ -43,18 +11,6 @@ https://cdnhls.xbdbotv.live/live/MTk3MjIwNzM6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnY
 https://cdnflv.xbdbotv.live/live/MTk3MjIwNzI6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmtkNGxwajVueW9ncm15cTFmd2t0M2w1ZA.flv
 #EXTINF:-1 tvg-id="" tvg-name="Aston Villa vs Crystal Palace" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15" group-title="Bia Ôm TV",22:00 05/12 ⚽ Aston Villa vs Crystal Palace (SAPPHIRE) [hls]
 https://cdnhls.xbdbotv.live/live/MTk3MjIwNzI6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmtkNGxwajVueW9ncm15cTFmd2t0M2w1ZA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs Coventry City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",22:00 05/12 ⚽ Manchester United vs Coventry City (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwNjc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnB3amR5YjU4eGFzazh1OThrNXI1eHVxeQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs Coventry City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",22:00 05/12 ⚽ Manchester United vs Coventry City (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNjc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnB3amR5YjU4eGFzazh1OThrNXI1eHVxeQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs Coventry City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",22:00 05/12 ⚽ Manchester United vs Coventry City (NEM NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwNjc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmRuMDJ2YXpvZnMxYWQ1cjF6OXA2dXNseg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs Coventry City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",22:00 05/12 ⚽ Manchester United vs Coventry City (NEM NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNjc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmRuMDJ2YXpvZnMxYWQ1cjF6OXA2dXNseg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs Coventry City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",22:00 05/12 ⚽ Manchester United vs Coventry City (TIGER) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwNjc6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmkxOGN1ODRtM2liZ2R4MGFrZHNpaTk1ZA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs Coventry City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",22:00 05/12 ⚽ Manchester United vs Coventry City (TIGER) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNjc6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmkxOGN1ODRtM2liZ2R4MGFrZHNpaTk1ZA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="LOSC Lille vs Auxerre" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/losc-lille-690" group-title="Bia Ôm TV",23:15 05/12 ⚽ LOSC Lille vs Auxerre (Vịt Nướng) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MTU1Mjg6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnFkdW53cTQyZzF6c2xzcHZ4Z2lhenN5ZA.flv
 #EXTINF:-1 tvg-id="" tvg-name="LOSC Lille vs Auxerre" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/losc-lille-690" group-title="Bia Ôm TV",23:15 05/12 ⚽ LOSC Lille vs Auxerre (Vịt Nướng) [hls]
@@ -63,10 +19,6 @@ https://cdnhls.xbdbotv.live/live/MTk3MTU1Mjg6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnF
 https://cdnflv.xbdbotv.live/live/MTk3MTM0ODU6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OmFlNGV3MjFjZjhpYnNsZWRyMTN2bjN2cQ.flv
 #EXTINF:-1 tvg-id="" tvg-name="Frosinone vs Inter Milan" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/frosinone-4070" group-title="Bia Ôm TV",00:00 06/12 ⚽ Frosinone vs Inter Milan (333) [hls]
 https://cdnhls.xbdbotv.live/live/MTk3MTM0ODU6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OmFlNGV3MjFjZjhpYnNsZWRyMTN2bjN2cQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Villarreal vs Real Sociedad" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/villarreal-3477" group-title="Bia Ôm TV",00:30 06/12 ⚽ Villarreal vs Real Sociedad (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MzI1OTM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmhjOG45b3RpN2Fsd2wxcGE2MXZmcDIxdQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Villarreal vs Real Sociedad" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/villarreal-3477" group-title="Bia Ôm TV",00:30 06/12 ⚽ Villarreal vs Real Sociedad (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MzI1OTM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmhjOG45b3RpN2Fsd2wxcGE2MXZmcDIxdQ/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Eintracht Frankfurt vs Werder Bremen" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/eintracht-frankfurt-366" group-title="Bia Ôm TV",00:30 06/12 ⚽ Eintracht Frankfurt vs Werder Bremen (NEM NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MzUwOTQ6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmNyamR4dWl4b3FucG9hZnBwZzhkbGRvaQ.flv
 #EXTINF:-1 tvg-id="" tvg-name="Eintracht Frankfurt vs Werder Bremen" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/eintracht-frankfurt-366" group-title="Bia Ôm TV",00:30 06/12 ⚽ Eintracht Frankfurt vs Werder Bremen (NEM NƯỚNG) [hls]
