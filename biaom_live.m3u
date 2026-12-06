@@ -1,20 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Shanghai Port vs Yunnan Yukun" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/shanghai-port-5751" group-title="Bia Ôm TV",18:00 06/12 ⚽ Shanghai Port vs Yunnan Yukun (SAPPHIRE) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjY5MzM6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnV6a2Zmd3F2MzE1cXk4dTNjOTUwY2U4NA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Shanghai Port vs Yunnan Yukun" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/shanghai-port-5751" group-title="Bia Ôm TV",18:00 06/12 ⚽ Shanghai Port vs Yunnan Yukun (SAPPHIRE) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjY5MzM6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnV6a2Zmd3F2MzE1cXk4dTNjOTUwY2U4NA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Genoa vs Torino FC" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/genoa-102" group-title="Bia Ôm TV",18:30 06/12 ⚽ Genoa vs Torino FC (TIGER) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MTM0ODQ6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnZkOWxmNGV6MXlpcm0yaDB0enZqMnFxbA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Genoa vs Torino FC" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/genoa-102" group-title="Bia Ôm TV",18:30 06/12 ⚽ Genoa vs Torino FC (TIGER) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MTM0ODQ6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnZkOWxmNGV6MXlpcm0yaDB0enZqMnFxbA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Burnley vs Preston North End" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/burnley-27" group-title="Bia Ôm TV",19:00 06/12 ⚽ Burnley vs Preston North End (SAPPORO) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Mjg5NDg6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmVqZTI5NngwaWxycjg4MTF4aXlpZjJ3MQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Burnley vs Preston North End" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/burnley-27" group-title="Bia Ôm TV",19:00 06/12 ⚽ Burnley vs Preston North End (SAPPORO) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Mjg5NDg6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmVqZTI5NngwaWxycjg4MTF4aXlpZjJ3MQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Osasuna vs Elche" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/osasuna-459" group-title="Bia Ôm TV",20:00 06/12 ⚽ Osasuna vs Elche (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MzI1OTc6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOms1OXBlOG5wYTA2dHAxaDhxY242NHBsbA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Osasuna vs Elche" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/osasuna-459" group-title="Bia Ôm TV",20:00 06/12 ⚽ Osasuna vs Elche (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MzI1OTc6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOms1OXBlOG5wYTA2dHAxaDhxY242NHBsbA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Lazio vs Atalanta" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/lazio-43" group-title="Bia Ôm TV",21:00 06/12 ⚽ Lazio vs Atalanta (NEM NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MTM0ODI6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmNlMzI1ODRlMjBzcmdxeDZ3cHE1MGVodA.flv
 #EXTINF:-1 tvg-id="" tvg-name="Lazio vs Atalanta" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/lazio-43" group-title="Bia Ôm TV",21:00 06/12 ⚽ Lazio vs Atalanta (NEM NƯỚNG) [hls]
