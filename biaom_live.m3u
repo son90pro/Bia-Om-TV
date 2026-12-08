@@ -1,17 +1,69 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Fiorentina vs Cagliari" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fiorentina-109" group-title="Bia Ôm TV",02:45 08/12 ⚽ Fiorentina vs Cagliari (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MTM0ODY6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmdpaHZ3dzd6MDVubDB5amd1eW1paDdqbg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Fiorentina vs Cagliari" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fiorentina-109" group-title="Bia Ôm TV",02:45 08/12 ⚽ Fiorentina vs Cagliari (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MTM0ODY6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmdpaHZ3dzd6MDVubDB5amd1eW1paDdqbg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Fiorentina vs Cagliari" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fiorentina-109" group-title="Bia Ôm TV",02:45 08/12 ⚽ Fiorentina vs Cagliari (NEM NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MTM0ODY6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnI1ZDFrOWFycWg1a3k1a2IxNHp0aXMzYw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Fiorentina vs Cagliari" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fiorentina-109" group-title="Bia Ôm TV",02:45 08/12 ⚽ Fiorentina vs Cagliari (NEM NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MTM0ODY6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnI1ZDFrOWFycWg1a3k1a2IxNHp0aXMzYw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Fiorentina vs Cagliari" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fiorentina-109" group-title="Bia Ôm TV",02:45 08/12 ⚽ Fiorentina vs Cagliari (SAPPORO) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MTM0ODY6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnNuMXVwd3A4Y2ZvbzYzNzA3MHJoNTMybg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Fiorentina vs Cagliari" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fiorentina-109" group-title="Bia Ôm TV",02:45 08/12 ⚽ Fiorentina vs Cagliari (SAPPORO) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MTM0ODY6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnNuMXVwd3A4Y2ZvbzYzNzA3MHJoNTMybg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sevilla vs Málaga" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sevilla-676" group-title="Bia Ôm TV",03:00 08/12 ⚽ Sevilla vs Málaga (ASAHI) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MzI1OTQ6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmJ5MjZ0Z2FkeHptMmY4ZDA1MmY5amdzNA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Sevilla vs Málaga" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sevilla-676" group-title="Bia Ôm TV",03:00 08/12 ⚽ Sevilla vs Málaga (ASAHI) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MzI1OTQ6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmJ5MjZ0Z2FkeHptMmY4ZDA1MmY5amdzNA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Madura United vs Bali United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/madura-united-7188" group-title="Bia Ôm TV",19:00 08/12 ⚽ Madura United vs Bali United (Vịt Nướng) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4MTM1OTM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnZ0dXNoMHYzYjYwNXN2aWpjeGV5bW11eQ.flv
+#EXTINF:-1 tvg-id="" tvg-name="Madura United vs Bali United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/madura-united-7188" group-title="Bia Ôm TV",19:00 08/12 ⚽ Madura United vs Bali United (Vịt Nướng) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4MTM1OTM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnZ0dXNoMHYzYjYwNXN2aWpjeGV5bW11eQ/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Adhyaksa vs Persija" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/adhyaksa-274562" group-title="Bia Ôm TV",19:00 08/12 ⚽ Adhyaksa vs Persija (TIGER) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4MTM1OTI6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmgxcWxqaGhyZHU5ZGp2ODh6OHNpMGIyYQ.flv
+#EXTINF:-1 tvg-id="" tvg-name="Adhyaksa vs Persija" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/adhyaksa-274562" group-title="Bia Ôm TV",19:00 08/12 ⚽ Adhyaksa vs Persija (TIGER) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4MTM1OTI6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmgxcWxqaGhyZHU5ZGp2ODh6OHNpMGIyYQ/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Al Gharafa vs Al Nassr" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-gharafa-422" group-title="Bia Ôm TV",23:00 08/12 ⚽ Al Gharafa vs Al Nassr (Lẩu Ếch) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NjcwMzE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmVnN3IycjB1ZnI2N3J3azlzaDV3NGxneg.flv
+#EXTINF:-1 tvg-id="" tvg-name="Al Gharafa vs Al Nassr" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-gharafa-422" group-title="Bia Ôm TV",23:00 08/12 ⚽ Al Gharafa vs Al Nassr (Lẩu Ếch) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NjcwMzE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmVnN3IycjB1ZnI2N3J3azlzaDV3NGxneg/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Al Gharafa vs Al Nassr" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-gharafa-422" group-title="Bia Ôm TV",23:00 08/12 ⚽ Al Gharafa vs Al Nassr (SAPPHIRE) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NjcwMzE6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnd0bGl3d3FhMzNmNXM1NjI3dmlxa2t3dA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Al Gharafa vs Al Nassr" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-gharafa-422" group-title="Bia Ôm TV",23:00 08/12 ⚽ Al Gharafa vs Al Nassr (SAPPHIRE) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NjcwMzE6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnd0bGl3d3FhMzNmNXM1NjI3dmlxa2t3dA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Al Gharafa vs Al Nassr" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-gharafa-422" group-title="Bia Ôm TV",23:00 08/12 ⚽ Al Gharafa vs Al Nassr (333) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NjcwMzE6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OnQ5bDVwbzRpaDFpZGk2ODV1Njh5MzNweA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Al Gharafa vs Al Nassr" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-gharafa-422" group-title="Bia Ôm TV",23:00 08/12 ⚽ Al Gharafa vs Al Nassr (333) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NjcwMzE6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OnQ5bDVwbzRpaDFpZGk2ODV1Njh5MzNweA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Villarreal vs Sabah" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/villarreal-3477" group-title="Bia Ôm TV",00:45 09/12 ⚽ Villarreal vs Sabah (NEM NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzM3MzI6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmptYXdkbXp5bTk3N3lmaDd0MGxjbXUzMA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Villarreal vs Sabah" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/villarreal-3477" group-title="Bia Ôm TV",00:45 09/12 ⚽ Villarreal vs Sabah (NEM NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzM3MzI6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmptYXdkbXp5bTk3N3lmaDd0MGxjbXUzMA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Villarreal vs Sabah" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/villarreal-3477" group-title="Bia Ôm TV",00:45 09/12 ⚽ Villarreal vs Sabah (HÀU NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzM3MzI6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnY4cTJubTB6YnV6Z3FnbXNqa2did3BjbQ.flv
+#EXTINF:-1 tvg-id="" tvg-name="Villarreal vs Sabah" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/villarreal-3477" group-title="Bia Ôm TV",00:45 09/12 ⚽ Villarreal vs Sabah (HÀU NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzM3MzI6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnY4cTJubTB6YnV6Z3FnbXNqa2did3BjbQ/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Villarreal vs Sabah" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/villarreal-3477" group-title="Bia Ôm TV",00:45 09/12 ⚽ Villarreal vs Sabah (TÔM CHIÊN) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzM3MzI6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnZnNTF1ZWJ2eWxzcG02aGY4MXlyeXM3eQ.flv
+#EXTINF:-1 tvg-id="" tvg-name="Villarreal vs Sabah" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/villarreal-3477" group-title="Bia Ôm TV",00:45 09/12 ⚽ Villarreal vs Sabah (TÔM CHIÊN) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzM3MzI6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnZnNTF1ZWJ2eWxzcG02aGY4MXlyeXM3eQ/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Viking vs Feyenoord" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/viking-321" group-title="Bia Ôm TV",00:45 09/12 ⚽ Viking vs Feyenoord (Vịt Nướng) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzM3MzE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmR2aDcxN3Z1dGVwbzcxNGtmcjRobnp0aw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Viking vs Feyenoord" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/viking-321" group-title="Bia Ôm TV",00:45 09/12 ⚽ Viking vs Feyenoord (Vịt Nướng) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzM3MzE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmR2aDcxN3Z1dGVwbzcxNGtmcjRobnp0aw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AS Roma vs Sporting CP" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/roma-37" group-title="Bia Ôm TV",03:00 09/12 ⚽ AS Roma vs Sporting CP (SAPPHIRE) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzMyNDY6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmQ5bThmNW14MWU3NDAydGszNDFyeXk2aQ.flv
+#EXTINF:-1 tvg-id="" tvg-name="AS Roma vs Sporting CP" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/roma-37" group-title="Bia Ôm TV",03:00 09/12 ⚽ AS Roma vs Sporting CP (SAPPHIRE) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzMyNDY6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmQ5bThmNW14MWU3NDAydGszNDFyeXk2aQ/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",03:00 09/12 ⚽ Manchester United vs RB Leipzig (TÔM CHIÊN) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzI2MzA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Oncxb2FkZ2I4Y2FxamVjZ29iODMzOHBzcQ.flv
+#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",03:00 09/12 ⚽ Manchester United vs RB Leipzig (TÔM CHIÊN) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzI2MzA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Oncxb2FkZ2I4Y2FxamVjZ29iODMzOHBzcQ/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",03:00 09/12 ⚽ Manchester United vs RB Leipzig (HÀU NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzI2MzA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnh0MWZ4b21hbzd1azQzYXBvcGJrYm9iag.flv
+#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",03:00 09/12 ⚽ Manchester United vs RB Leipzig (HÀU NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzI2MzA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnh0MWZ4b21hbzd1azQzYXBvcGJrYm9iag/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",03:00 09/12 ⚽ Manchester United vs RB Leipzig (ASAHI) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzI2MzA6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmQ2cWZmdXByMjBwOXEzdXNhaTFuNWUzag.flv
+#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",03:00 09/12 ⚽ Manchester United vs RB Leipzig (ASAHI) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzI2MzA6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmQ2cWZmdXByMjBwOXEzdXNhaTFuNWUzag/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FC Barcelona vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Bia Ôm TV",03:00 09/12 ⚽ FC Barcelona vs Manchester City (Vịt Nướng) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzI1OTA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmpyM3g4NXoybnkyMWFiYXAxenFheTJ4NA.flv
+#EXTINF:-1 tvg-id="" tvg-name="FC Barcelona vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Bia Ôm TV",03:00 09/12 ⚽ FC Barcelona vs Manchester City (Vịt Nướng) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzI1OTA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmpyM3g4NXoybnkyMWFiYXAxenFheTJ4NA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FC Barcelona vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Bia Ôm TV",03:00 09/12 ⚽ FC Barcelona vs Manchester City (333) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzI1OTA6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OnM1M3F2am5xdGV1OHR0dGE4emxtYTRhaA.flv
+#EXTINF:-1 tvg-id="" tvg-name="FC Barcelona vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Bia Ôm TV",03:00 09/12 ⚽ FC Barcelona vs Manchester City (333) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzI1OTA6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OnM1M3F2am5xdGV1OHR0dGE4emxtYTRhaA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FC Barcelona vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Bia Ôm TV",03:00 09/12 ⚽ FC Barcelona vs Manchester City (SAPPORO) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzI1OTA6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmhzeWFvcDFkNDZsNGhwb2ZzenpqM2R1aA.flv
+#EXTINF:-1 tvg-id="" tvg-name="FC Barcelona vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Bia Ôm TV",03:00 09/12 ⚽ FC Barcelona vs Manchester City (SAPPORO) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzI1OTA6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmhzeWFvcDFkNDZsNGhwb2ZzenpqM2R1aA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Aston Villa vs Paris Saint-Germain" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15" group-title="Bia Ôm TV",03:00 09/12 ⚽ Aston Villa vs Paris Saint-Germain (Lẩu Ếch) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzI2MjU6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnI4Z2d0c2hyOTczdWxpcWp6Y2JrYWV6aw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Aston Villa vs Paris Saint-Germain" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15" group-title="Bia Ôm TV",03:00 09/12 ⚽ Aston Villa vs Paris Saint-Germain (Lẩu Ếch) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzI2MjU6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnI4Z2d0c2hyOTczdWxpcWp6Y2JrYWV6aw/index.m3u8
