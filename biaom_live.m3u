@@ -1,28 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Gamba Osaka vs Urawa Red Diamonds" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gamba-osaka-14754" group-title="Bia Ôm TV",16:00 09/12 ⚽ Gamba Osaka vs Urawa Red Diamonds (SAPPHIRE) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4OTc2NDg6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmRtd3Q4ZHRmcjB1MnZzOXFxdmRpejhuaA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Gamba Osaka vs Urawa Red Diamonds" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gamba-osaka-14754" group-title="Bia Ôm TV",16:00 09/12 ⚽ Gamba Osaka vs Urawa Red Diamonds (SAPPHIRE) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4OTc2NDg6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmRtd3Q4ZHRmcjB1MnZzOXFxdmRpejhuaA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Machida Zelvia vs Tokyo Verdy" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/machida-zelvia-9180" group-title="Bia Ôm TV",16:30 09/12 ⚽ Machida Zelvia vs Tokyo Verdy (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4OTc2NTE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmk4bjJhNHh6cXc5Mzhpc3hhNHN3aTR5MA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Machida Zelvia vs Tokyo Verdy" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/machida-zelvia-9180" group-title="Bia Ôm TV",16:30 09/12 ⚽ Machida Zelvia vs Tokyo Verdy (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4OTc2NTE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmk4bjJhNHh6cXc5Mzhpc3hhNHN3aTR5MA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Kashima Antlers vs Cerezo Osaka" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/kashima-antlers-3690" group-title="Bia Ôm TV",17:00 09/12 ⚽ Kashima Antlers vs Cerezo Osaka (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4OTc2NTQ6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnBsM2wxdWlvcWE4Mm03Y2w4eW1wY21xZA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Kashima Antlers vs Cerezo Osaka" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/kashima-antlers-3690" group-title="Bia Ôm TV",17:00 09/12 ⚽ Kashima Antlers vs Cerezo Osaka (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4OTc2NTQ6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnBsM2wxdWlvcWE4Mm03Y2w4eW1wY21xZA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Kuching FA vs Borneo" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/kuching-fa-160711" group-title="Bia Ôm TV",18:30 09/12 ⚽ Kuching FA vs Borneo (TÔM CHIÊN) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjA0Njc6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmVnZTM5ODMycjJpa2F0aXl1azVvdzFuZQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Kuching FA vs Borneo" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/kuching-fa-160711" group-title="Bia Ôm TV",18:30 09/12 ⚽ Kuching FA vs Borneo (TÔM CHIÊN) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjA0Njc6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmVnZTM5ODMycjJpa2F0aXl1azVvdzFuZQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Tampines Rovers vs Công an TP.Hồ Chí Minh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/tampines-rovers-8105" group-title="Bia Ôm TV",18:30 09/12 ⚽ Tampines Rovers vs Công an TP.Hồ Chí Minh (NEM NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjA0NjU6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Om9sOHp0bXFqYjdtdDdwa2g3NjUwcmd0bg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Tampines Rovers vs Công an TP.Hồ Chí Minh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/tampines-rovers-8105" group-title="Bia Ôm TV",18:30 09/12 ⚽ Tampines Rovers vs Công an TP.Hồ Chí Minh (NEM NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjA0NjU6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Om9sOHp0bXFqYjdtdDdwa2g3NjUwcmd0bg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Ratchaburi Mitrphol FC vs Manila Digger" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ratchaburi-mitrphol-fc-6405" group-title="Bia Ôm TV",19:00 09/12 ⚽ Ratchaburi Mitrphol FC vs Manila Digger (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjA0NjY6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmlpbm12OGQxaWIxdHFseGs1NGJraHRpeQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Ratchaburi Mitrphol FC vs Manila Digger" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ratchaburi-mitrphol-fc-6405" group-title="Bia Ôm TV",19:00 09/12 ⚽ Ratchaburi Mitrphol FC vs Manila Digger (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjA0NjY6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmlpbm12OGQxaWIxdHFseGs1NGJraHRpeQ/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Slovan Bratislava vs Shakhtar Donetsk" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/slovan-bratislava-2417" group-title="Bia Ôm TV",00:45 10/12 ⚽ Slovan Bratislava vs Shakhtar Donetsk (SAPPHIRE) [flv]
 https://cdnflv.xbdbotv.live/live/MTk4NzM3NDA6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnBlM2ZsNG1pbnBhN25seHI0dWRyYzRncg.flv
 #EXTINF:-1 tvg-id="" tvg-name="Slovan Bratislava vs Shakhtar Donetsk" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/slovan-bratislava-2417" group-title="Bia Ôm TV",00:45 10/12 ⚽ Slovan Bratislava vs Shakhtar Donetsk (SAPPHIRE) [hls]
