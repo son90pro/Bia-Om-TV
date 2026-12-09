@@ -1,33 +1,73 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="AS Roma vs Sporting CP" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/roma-37" group-title="Bia Ôm TV",03:00 09/12 ⚽ AS Roma vs Sporting CP (SAPPHIRE) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4NzMyNDY6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmQ5bThmNW14MWU3NDAydGszNDFyeXk2aQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="AS Roma vs Sporting CP" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/roma-37" group-title="Bia Ôm TV",03:00 09/12 ⚽ AS Roma vs Sporting CP (SAPPHIRE) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4NzMyNDY6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmQ5bThmNW14MWU3NDAydGszNDFyeXk2aQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",03:00 09/12 ⚽ Manchester United vs RB Leipzig (TÔM CHIÊN) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4NzI2MzA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Oncxb2FkZ2I4Y2FxamVjZ29iODMzOHBzcQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",03:00 09/12 ⚽ Manchester United vs RB Leipzig (TÔM CHIÊN) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4NzI2MzA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Oncxb2FkZ2I4Y2FxamVjZ29iODMzOHBzcQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",03:00 09/12 ⚽ Manchester United vs RB Leipzig (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4NzI2MzA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnh0MWZ4b21hbzd1azQzYXBvcGJrYm9iag.flv
-#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",03:00 09/12 ⚽ Manchester United vs RB Leipzig (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4NzI2MzA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnh0MWZ4b21hbzd1azQzYXBvcGJrYm9iag/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",03:00 09/12 ⚽ Manchester United vs RB Leipzig (ASAHI) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4NzI2MzA6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmQ2cWZmdXByMjBwOXEzdXNhaTFuNWUzag.flv
-#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",03:00 09/12 ⚽ Manchester United vs RB Leipzig (ASAHI) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4NzI2MzA6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmQ2cWZmdXByMjBwOXEzdXNhaTFuNWUzag/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FC Barcelona vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Bia Ôm TV",03:00 09/12 ⚽ FC Barcelona vs Manchester City (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4NzI1OTA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmpyM3g4NXoybnkyMWFiYXAxenFheTJ4NA.flv
-#EXTINF:-1 tvg-id="" tvg-name="FC Barcelona vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Bia Ôm TV",03:00 09/12 ⚽ FC Barcelona vs Manchester City (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4NzI1OTA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmpyM3g4NXoybnkyMWFiYXAxenFheTJ4NA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FC Barcelona vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Bia Ôm TV",03:00 09/12 ⚽ FC Barcelona vs Manchester City (333) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4NzI1OTA6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OnM1M3F2am5xdGV1OHR0dGE4emxtYTRhaA.flv
-#EXTINF:-1 tvg-id="" tvg-name="FC Barcelona vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Bia Ôm TV",03:00 09/12 ⚽ FC Barcelona vs Manchester City (333) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4NzI1OTA6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OnM1M3F2am5xdGV1OHR0dGE4emxtYTRhaA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FC Barcelona vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Bia Ôm TV",03:00 09/12 ⚽ FC Barcelona vs Manchester City (SAPPORO) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4NzI1OTA6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmhzeWFvcDFkNDZsNGhwb2ZzenpqM2R1aA.flv
-#EXTINF:-1 tvg-id="" tvg-name="FC Barcelona vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Bia Ôm TV",03:00 09/12 ⚽ FC Barcelona vs Manchester City (SAPPORO) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4NzI1OTA6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmhzeWFvcDFkNDZsNGhwb2ZzenpqM2R1aA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Aston Villa vs Paris Saint-Germain" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15" group-title="Bia Ôm TV",03:00 09/12 ⚽ Aston Villa vs Paris Saint-Germain (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4NzI2MjU6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnI4Z2d0c2hyOTczdWxpcWp6Y2JrYWV6aw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Aston Villa vs Paris Saint-Germain" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15" group-title="Bia Ôm TV",03:00 09/12 ⚽ Aston Villa vs Paris Saint-Germain (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4NzI2MjU6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnI4Z2d0c2hyOTczdWxpcWp6Y2JrYWV6aw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Gamba Osaka vs Urawa Red Diamonds" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gamba-osaka-14754" group-title="Bia Ôm TV",16:00 09/12 ⚽ Gamba Osaka vs Urawa Red Diamonds (SAPPHIRE) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4OTc2NDg6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmRtd3Q4ZHRmcjB1MnZzOXFxdmRpejhuaA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Gamba Osaka vs Urawa Red Diamonds" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gamba-osaka-14754" group-title="Bia Ôm TV",16:00 09/12 ⚽ Gamba Osaka vs Urawa Red Diamonds (SAPPHIRE) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4OTc2NDg6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmRtd3Q4ZHRmcjB1MnZzOXFxdmRpejhuaA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Machida Zelvia vs Tokyo Verdy" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/machida-zelvia-9180" group-title="Bia Ôm TV",16:30 09/12 ⚽ Machida Zelvia vs Tokyo Verdy (Lẩu Ếch) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4OTc2NTE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmk4bjJhNHh6cXc5Mzhpc3hhNHN3aTR5MA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Machida Zelvia vs Tokyo Verdy" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/machida-zelvia-9180" group-title="Bia Ôm TV",16:30 09/12 ⚽ Machida Zelvia vs Tokyo Verdy (Lẩu Ếch) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4OTc2NTE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmk4bjJhNHh6cXc5Mzhpc3hhNHN3aTR5MA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Kashima Antlers vs Cerezo Osaka" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/kashima-antlers-3690" group-title="Bia Ôm TV",17:00 09/12 ⚽ Kashima Antlers vs Cerezo Osaka (Vịt Nướng) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4OTc2NTQ6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnBsM2wxdWlvcWE4Mm03Y2w4eW1wY21xZA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Kashima Antlers vs Cerezo Osaka" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/kashima-antlers-3690" group-title="Bia Ôm TV",17:00 09/12 ⚽ Kashima Antlers vs Cerezo Osaka (Vịt Nướng) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4OTc2NTQ6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnBsM2wxdWlvcWE4Mm03Y2w4eW1wY21xZA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Kuching FA vs Borneo" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/kuching-fa-160711" group-title="Bia Ôm TV",18:30 09/12 ⚽ Kuching FA vs Borneo (TÔM CHIÊN) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjA0Njc6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmVnZTM5ODMycjJpa2F0aXl1azVvdzFuZQ.flv
+#EXTINF:-1 tvg-id="" tvg-name="Kuching FA vs Borneo" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/kuching-fa-160711" group-title="Bia Ôm TV",18:30 09/12 ⚽ Kuching FA vs Borneo (TÔM CHIÊN) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjA0Njc6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmVnZTM5ODMycjJpa2F0aXl1azVvdzFuZQ/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Tampines Rovers vs Công an TP.Hồ Chí Minh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/tampines-rovers-8105" group-title="Bia Ôm TV",18:30 09/12 ⚽ Tampines Rovers vs Công an TP.Hồ Chí Minh (NEM NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjA0NjU6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Om9sOHp0bXFqYjdtdDdwa2g3NjUwcmd0bg.flv
+#EXTINF:-1 tvg-id="" tvg-name="Tampines Rovers vs Công an TP.Hồ Chí Minh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/tampines-rovers-8105" group-title="Bia Ôm TV",18:30 09/12 ⚽ Tampines Rovers vs Công an TP.Hồ Chí Minh (NEM NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjA0NjU6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Om9sOHp0bXFqYjdtdDdwa2g3NjUwcmd0bg/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ratchaburi Mitrphol FC vs Manila Digger" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ratchaburi-mitrphol-fc-6405" group-title="Bia Ôm TV",19:00 09/12 ⚽ Ratchaburi Mitrphol FC vs Manila Digger (HÀU NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjA0NjY6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmlpbm12OGQxaWIxdHFseGs1NGJraHRpeQ.flv
+#EXTINF:-1 tvg-id="" tvg-name="Ratchaburi Mitrphol FC vs Manila Digger" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ratchaburi-mitrphol-fc-6405" group-title="Bia Ôm TV",19:00 09/12 ⚽ Ratchaburi Mitrphol FC vs Manila Digger (HÀU NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjA0NjY6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmlpbm12OGQxaWIxdHFseGs1NGJraHRpeQ/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Slovan Bratislava vs Shakhtar Donetsk" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/slovan-bratislava-2417" group-title="Bia Ôm TV",00:45 10/12 ⚽ Slovan Bratislava vs Shakhtar Donetsk (SAPPHIRE) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzM3NDA6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnBlM2ZsNG1pbnBhN25seHI0dWRyYzRncg.flv
+#EXTINF:-1 tvg-id="" tvg-name="Slovan Bratislava vs Shakhtar Donetsk" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/slovan-bratislava-2417" group-title="Bia Ôm TV",00:45 10/12 ⚽ Slovan Bratislava vs Shakhtar Donetsk (SAPPHIRE) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzM3NDA6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnBlM2ZsNG1pbnBhN25seHI0dWRyYzRncg/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Real Betis vs Como" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/real-betis-485" group-title="Bia Ôm TV",00:45 10/12 ⚽ Real Betis vs Como (Vịt Nướng) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzM3NDE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm53MHVrMDA4enN5Z2p5bHF0bmozb29qNA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Real Betis vs Como" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/real-betis-485" group-title="Bia Ôm TV",00:45 10/12 ⚽ Real Betis vs Como (Vịt Nướng) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzM3NDE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm53MHVrMDA4enN5Z2p5bHF0bmozb29qNA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Real Betis vs Como" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/real-betis-485" group-title="Bia Ôm TV",00:45 10/12 ⚽ Real Betis vs Como (Lẩu Ếch) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzM3NDE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmd1c244Zmd1Z3U1em5uOHlwY2JrenViaA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Real Betis vs Como" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/real-betis-485" group-title="Bia Ôm TV",00:45 10/12 ⚽ Real Betis vs Como (Lẩu Ếch) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzM3NDE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmd1c244Zmd1Z3U1em5uOHlwY2JrenViaA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Real Betis vs Como" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/real-betis-485" group-title="Bia Ôm TV",00:45 10/12 ⚽ Real Betis vs Como (TIGER) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzM3NDE6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4Onp4N24yZ2NpYTF2Nm1nbmVwZDNpNjRqcw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Real Betis vs Como" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/real-betis-485" group-title="Bia Ôm TV",00:45 10/12 ⚽ Real Betis vs Como (TIGER) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzM3NDE6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4Onp4N24yZ2NpYTF2Nm1nbmVwZDNpNjRqcw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PSV Eindhoven vs Atlético Madrid" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/psv-682" group-title="Bia Ôm TV",03:00 10/12 ⚽ PSV Eindhoven vs Atlético Madrid (HÀU NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzM3NDM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnczNm00dGxhNmwwdnNvaTYxd2lteGdkbA.flv
+#EXTINF:-1 tvg-id="" tvg-name="PSV Eindhoven vs Atlético Madrid" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/psv-682" group-title="Bia Ôm TV",03:00 10/12 ⚽ PSV Eindhoven vs Atlético Madrid (HÀU NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzM3NDM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnczNm00dGxhNmwwdnNvaTYxd2lteGdkbA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Liverpool vs Porto" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/liverpool-8" group-title="Bia Ôm TV",03:00 10/12 ⚽ Liverpool vs Porto (SAPPORO) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzI2MjE6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnN2dHRpdTBjcXkwdjk4MGNnY3JxenFzNA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Liverpool vs Porto" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/liverpool-8" group-title="Bia Ôm TV",03:00 10/12 ⚽ Liverpool vs Porto (SAPPORO) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzI2MjE6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnN2dHRpdTBjcXkwdjk4MGNnY3JxenFzNA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Borussia Dortmund vs Inter Milan" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borussia-dortmund-68" group-title="Bia Ôm TV",03:00 10/12 ⚽ Borussia Dortmund vs Inter Milan (NEM NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzI2NDQ6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnEyZ2JkZ2diOXlyMWp3anVzdWV5ZHU2cw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Borussia Dortmund vs Inter Milan" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borussia-dortmund-68" group-title="Bia Ôm TV",03:00 10/12 ⚽ Borussia Dortmund vs Inter Milan (NEM NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzI2NDQ6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnEyZ2JkZ2diOXlyMWp3anVzdWV5ZHU2cw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Borussia Dortmund vs Inter Milan" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borussia-dortmund-68" group-title="Bia Ôm TV",03:00 10/12 ⚽ Borussia Dortmund vs Inter Milan (ASAHI) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzI2NDQ6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Onc4aWx5d2N6bzRuOXJ3MXMxcmFxNjBwOQ.flv
+#EXTINF:-1 tvg-id="" tvg-name="Borussia Dortmund vs Inter Milan" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borussia-dortmund-68" group-title="Bia Ôm TV",03:00 10/12 ⚽ Borussia Dortmund vs Inter Milan (ASAHI) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzI2NDQ6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Onc4aWx5d2N6bzRuOXJ3MXMxcmFxNjBwOQ/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Borussia Dortmund vs Inter Milan" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borussia-dortmund-68" group-title="Bia Ôm TV",03:00 10/12 ⚽ Borussia Dortmund vs Inter Milan (TÔM CHIÊN) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzI2NDQ6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnMyc2Zwc2p6MGt0b2xuajFoNDJmMTJ2bg.flv
+#EXTINF:-1 tvg-id="" tvg-name="Borussia Dortmund vs Inter Milan" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borussia-dortmund-68" group-title="Bia Ôm TV",03:00 10/12 ⚽ Borussia Dortmund vs Inter Milan (TÔM CHIÊN) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzI2NDQ6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnMyc2Zwc2p6MGt0b2xuajFoNDJmMTJ2bg/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Arsenal vs Real Madrid" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="Bia Ôm TV",03:00 10/12 ⚽ Arsenal vs Real Madrid (Vịt Nướng) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzI1OTE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmM3aWNkZ204eG44M3VoeGtud3I3aGJrYg.flv
+#EXTINF:-1 tvg-id="" tvg-name="Arsenal vs Real Madrid" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="Bia Ôm TV",03:00 10/12 ⚽ Arsenal vs Real Madrid (Vịt Nướng) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzI1OTE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmM3aWNkZ204eG44M3VoeGtud3I3aGJrYg/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Arsenal vs Real Madrid" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="Bia Ôm TV",03:00 10/12 ⚽ Arsenal vs Real Madrid (Lẩu Ếch) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzI1OTE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmJvb3BoZG9yczR5aTVlemRuM2dmOWMxbA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Arsenal vs Real Madrid" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="Bia Ôm TV",03:00 10/12 ⚽ Arsenal vs Real Madrid (Lẩu Ếch) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzI1OTE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmJvb3BoZG9yczR5aTVlemRuM2dmOWMxbA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Arsenal vs Real Madrid" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="Bia Ôm TV",03:00 10/12 ⚽ Arsenal vs Real Madrid (SAPPHIRE) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4NzI1OTE6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmlxZHpraWVvY2VjMGx0bjJzMHNocDkyZg.flv
+#EXTINF:-1 tvg-id="" tvg-name="Arsenal vs Real Madrid" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="Bia Ôm TV",03:00 10/12 ⚽ Arsenal vs Real Madrid (SAPPHIRE) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4NzI1OTE6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmlxZHpraWVvY2VjMGx0bjJzMHNocDkyZg/index.m3u8
