@@ -1,32 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Adelaide United vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/adelaide-united-2967" group-title="Bia Ôm TV",15:40 11/12 ⚽ Adelaide United vs Macarthur (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3ODg6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmhjejFvb2ttZTd5NDFobWh3YTJmanBiYw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Adelaide United vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/adelaide-united-2967" group-title="Bia Ôm TV",15:40 11/12 ⚽ Adelaide United vs Macarthur (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3ODg6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmhjejFvb2ttZTd5NDFobWh3YTJmanBiYw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Perth Glory vs Melbourne City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/perth-glory-300" group-title="Bia Ôm TV",17:45 11/12 ⚽ Perth Glory vs Melbourne City (SAPPORO) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3ODc6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmRmNDdiaTd6NnZiYmN4Z2Nmd3Y5Mjg3Mw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Perth Glory vs Melbourne City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/perth-glory-300" group-title="Bia Ôm TV",17:45 11/12 ⚽ Perth Glory vs Melbourne City (SAPPORO) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3ODc6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmRmNDdiaTd6NnZiYmN4Z2Nmd3Y5Mjg3Mw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Al-Qadsiah vs Al Fateh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/alqadsiah-13092" group-title="Bia Ôm TV",18:40 11/12 ⚽ Al-Qadsiah vs Al Fateh (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Nzg4MDU6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmtwaGw3bnFwcXN0OTI4c216aTNpczk0NQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Al-Qadsiah vs Al Fateh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/alqadsiah-13092" group-title="Bia Ôm TV",18:40 11/12 ⚽ Al-Qadsiah vs Al Fateh (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Nzg4MDU6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmtwaGw3bnFwcXN0OTI4c216aTNpczk0NQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Thể Công-Viettel vs Hà Nội" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/the-congviettel-18975" group-title="Bia Ôm TV",19:15 11/12 ⚽ Thể Công-Viettel vs Hà Nội (SAPPHIRE) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4NzI5NjY6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmQ5Ync2YmI3NXM3enVlcnlmNWYyNHcxZw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Thể Công-Viettel vs Hà Nội" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/the-congviettel-18975" group-title="Bia Ôm TV",19:15 11/12 ⚽ Thể Công-Viettel vs Hà Nội (SAPPHIRE) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4NzI5NjY6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmQ5Ync2YmI3NXM3enVlcnlmNWYyNHcxZw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Al Kholood vs Al Hilal" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-kholood-232744" group-title="Bia Ôm TV",21:50 11/12 ⚽ Al Kholood vs Al Hilal (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Nzg4MTE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnlobXBlbWtmejh5eWRmcnp3cnoyamt6aw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Al Kholood vs Al Hilal" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-kholood-232744" group-title="Bia Ôm TV",21:50 11/12 ⚽ Al Kholood vs Al Hilal (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Nzg4MTE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnlobXBlbWtmejh5eWRmcnp3cnoyamt6aw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Al Ittihad vs Al Ahli" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ittihad-476" group-title="Bia Ôm TV",00:30 12/12 ⚽ Al Ittihad vs Al Ahli (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Nzg4MTM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOndzM2M0emh3cHM4b3JqbnR5c3dpdTJ2Yg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Al Ittihad vs Al Ahli" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ittihad-476" group-title="Bia Ôm TV",00:30 12/12 ⚽ Al Ittihad vs Al Ahli (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Nzg4MTM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOndzM2M0emh3cHM4b3JqbnR5c3dpdTJ2Yg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Al Ittihad vs Al Ahli" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ittihad-476" group-title="Bia Ôm TV",00:30 12/12 ⚽ Al Ittihad vs Al Ahli (TIGER) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Nzg4MTM6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4Omd0N3c0Z2ppbjF0cXV5eXY3djc3MHV1Zw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Al Ittihad vs Al Ahli" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ittihad-476" group-title="Bia Ôm TV",00:30 12/12 ⚽ Al Ittihad vs Al Ahli (TIGER) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Nzg4MTM6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4Omd0N3c0Z2ppbjF0cXV5eXY3djc3MHV1Zw/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Hamburger SV vs Schalke 04" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hamburger-sv-2708" group-title="Bia Ôm TV",02:30 12/12 ⚽ Hamburger SV vs Schalke 04 (HÀU NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MzUwODQ6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnc2N2FtcjczcGgxd2Y2ZWEzZzNlcnc4dw.flv
 #EXTINF:-1 tvg-id="" tvg-name="Hamburger SV vs Schalke 04" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hamburger-sv-2708" group-title="Bia Ôm TV",02:30 12/12 ⚽ Hamburger SV vs Schalke 04 (HÀU NƯỚNG) [hls]
