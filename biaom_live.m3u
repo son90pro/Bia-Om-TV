@@ -1,8 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Western Sydney Wanderers vs Wellington Phoenix" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/western-sydney-wanderers-1264" group-title="Bia Ôm TV",15:00 13/12 ⚽ Western Sydney Wanderers vs Wellington Phoenix (ASAHI) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3ODM6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnN6aXIwdWp6cmdmZmhwN2d5NnhpbTRjag.flv
-#EXTINF:-1 tvg-id="" tvg-name="Western Sydney Wanderers vs Wellington Phoenix" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/western-sydney-wanderers-1264" group-title="Bia Ôm TV",15:00 13/12 ⚽ Western Sydney Wanderers vs Wellington Phoenix (ASAHI) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3ODM6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnN6aXIwdWp6cmdmZmhwN2d5NnhpbTRjag/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Đông Á Thanh Hoá vs Công an TP.Hồ Chí Minh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ong-a-thanh-hoa-11246" group-title="Bia Ôm TV",17:00 13/12 ⚽ Đông Á Thanh Hoá vs Công an TP.Hồ Chí Minh (TÔM CHIÊN) [flv]
 https://cdnflv.xbdbotv.live/live/MTk4NzI5NzA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnNpZTk2bmhlemw0MzB0MWZmZHdvY3dldQ.flv
 #EXTINF:-1 tvg-id="" tvg-name="Đông Á Thanh Hoá vs Công an TP.Hồ Chí Minh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ong-a-thanh-hoa-11246" group-title="Bia Ôm TV",17:00 13/12 ⚽ Đông Á Thanh Hoá vs Công an TP.Hồ Chí Minh (TÔM CHIÊN) [hls]
