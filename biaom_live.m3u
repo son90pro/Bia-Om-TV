@@ -1,24 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Al Riyadh vs Al Ittihad" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-riyadh-17705" group-title="Bia Ôm TV",21:45 17/12 ⚽ Al Riyadh vs Al Ittihad (Cá Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Nzg4MjM6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnBuamxucm1hZXNkOXhvNXc1N2lmNXk3dA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Al Riyadh vs Al Ittihad" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-riyadh-17705" group-title="Bia Ôm TV",21:45 17/12 ⚽ Al Riyadh vs Al Ittihad (Cá Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Nzg4MjM6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnBuamxucm1hZXNkOXhvNXc1N2lmNXk3dA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Al Hilal vs Abha" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-hilal-7011" group-title="Bia Ôm TV",23:00 17/12 ⚽ Al Hilal vs Abha (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Nzg4Mjc6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnhibGozc2tucDdkMG1vZjRqb2ttcWIxbA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Al Hilal vs Abha" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-hilal-7011" group-title="Bia Ôm TV",23:00 17/12 ⚽ Al Hilal vs Abha (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Nzg4Mjc6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnhibGozc2tucDdkMG1vZjRqb2ttcWIxbA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Al Hilal vs Abha" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-hilal-7011" group-title="Bia Ôm TV",23:00 17/12 ⚽ Al Hilal vs Abha (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Nzg4Mjc6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnpueTZkbmo4bTE5NW84amFib3c5YXZ0aQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Al Hilal vs Abha" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-hilal-7011" group-title="Bia Ôm TV",23:00 17/12 ⚽ Al Hilal vs Abha (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Nzg4Mjc6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnpueTZkbmo4bTE5NW84amFib3c5YXZ0aQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Al Hilal vs Abha" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-hilal-7011" group-title="Bia Ôm TV",23:00 17/12 ⚽ Al Hilal vs Abha (SAPPHIRE) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Nzg4Mjc6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnpqenZkc2FueXJtaXdnNWR5bm5oZnFoOQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Al Hilal vs Abha" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-hilal-7011" group-title="Bia Ôm TV",23:00 17/12 ⚽ Al Hilal vs Abha (SAPPHIRE) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Nzg4Mjc6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnpqenZkc2FueXJtaXdnNWR5bm5oZnFoOQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Excelsior '31 vs NEC Nijmegen" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/excelsior-31-2838" group-title="Bia Ôm TV",00:45 18/12 ⚽ Excelsior '31 vs NEC Nijmegen (Cá Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk5MDMzNjY6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOm11YWpmMHdkY2h2NDZyOXJhOW1ndWV6bw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Excelsior '31 vs NEC Nijmegen" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/excelsior-31-2838" group-title="Bia Ôm TV",00:45 18/12 ⚽ Excelsior '31 vs NEC Nijmegen (Cá Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk5MDMzNjY6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOm11YWpmMHdkY2h2NDZyOXJhOW1ndWV6bw/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Panathinaikos vs Brighton & Hove Albion" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/panathinaikos-57" group-title="Bia Ôm TV",03:00 18/12 ⚽ Panathinaikos vs Brighton & Hove Albion (Lẩu Ếch) [flv]
 https://cdnflv.xbdbotv.live/live/MTk4NzM5NjE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmV2MnZ4YWQ1Ynh4c2V1OXVxbW1oNHUyZw.flv
 #EXTINF:-1 tvg-id="" tvg-name="Panathinaikos vs Brighton & Hove Albion" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/panathinaikos-57" group-title="Bia Ôm TV",03:00 18/12 ⚽ Panathinaikos vs Brighton & Hove Albion (Lẩu Ếch) [hls]
