@@ -1,28 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Perth Glory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:40 18/12 ⚽ Sydney vs Perth Glory (TÔM CHIÊN) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3ODI6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmM0MzlkOW1uY2E2Z2c5MHdibGZhMTZ0cw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Perth Glory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:40 18/12 ⚽ Sydney vs Perth Glory (TÔM CHIÊN) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3ODI6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmM0MzlkOW1uY2E2Z2c5MHdibGZhMTZ0cw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Perth Glory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:40 18/12 ⚽ Sydney vs Perth Glory (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3ODI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmg3dm1iazE5cDh0cG0ycHhhdHQ1MXdrMA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Perth Glory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:40 18/12 ⚽ Sydney vs Perth Glory (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3ODI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmg3dm1iazE5cDh0cG0ycHhhdHQ1MXdrMA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Perth Glory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:40 18/12 ⚽ Sydney vs Perth Glory (SAPPORO) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3ODI6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnMxd3JyeHNub3EzN285ZHZqc3AwYWE5bw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Perth Glory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:40 18/12 ⚽ Sydney vs Perth Glory (SAPPORO) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3ODI6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnMxd3JyeHNub3EzN285ZHZqc3AwYWE5bw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Persita vs Persebaya Surabaya" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persita-18216" group-title="Bia Ôm TV",19:00 18/12 ⚽ Persita vs Persebaya Surabaya (SAPPHIRE) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM2MTU6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmRieGd0M3JyZWF6bGw0dHlmNWhhZzFnMA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Persita vs Persebaya Surabaya" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persita-18216" group-title="Bia Ôm TV",19:00 18/12 ⚽ Persita vs Persebaya Surabaya (SAPPHIRE) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MTU6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmRieGd0M3JyZWF6bGw0dHlmNWhhZzFnMA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Bali United vs PSIM Yogyakarta" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bali-united-4174" group-title="Bia Ôm TV",19:00 18/12 ⚽ Bali United vs PSIM Yogyakarta (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM2MTQ6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm1zZzN4eGVrbzh1b3Nnc3RwaWZrcmZpdw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Bali United vs PSIM Yogyakarta" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bali-united-4174" group-title="Bia Ôm TV",19:00 18/12 ⚽ Bali United vs PSIM Yogyakarta (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MTQ6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm1zZzN4eGVrbzh1b3Nnc3RwaWZrcmZpdw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Thể Công-Viettel vs Hoàng Anh Gia Lai" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/the-congviettel-18975" group-title="Bia Ôm TV",19:15 18/12 ⚽ Thể Công-Viettel vs Hoàng Anh Gia Lai (333) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4NzI5Nzc6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OmRkMTQ4cXZ2bWw0bWhuYWpoc293amU4aQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Thể Công-Viettel vs Hoàng Anh Gia Lai" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/the-congviettel-18975" group-title="Bia Ôm TV",19:15 18/12 ⚽ Thể Công-Viettel vs Hoàng Anh Gia Lai (333) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4NzI5Nzc6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OmRkMTQ4cXZ2bWw0bWhuYWpoc293amU4aQ/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Al Khaleej vs Al Draih" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-khaleej-12216" group-title="Bia Ôm TV",20:00 18/12 ⚽ Al Khaleej vs Al Draih (ASAHI) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3Nzg4MjU6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmNrajY0MzQ4dW82Mmc2NDU3Z2NqNmw1bg.flv
 #EXTINF:-1 tvg-id="" tvg-name="Al Khaleej vs Al Draih" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-khaleej-12216" group-title="Bia Ôm TV",20:00 18/12 ⚽ Al Khaleej vs Al Draih (ASAHI) [hls]
@@ -35,10 +11,6 @@ https://cdnhls.xbdbotv.live/live/MTk3NDY1MTg6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnh
 https://cdnflv.xbdbotv.live/live/MTk5MTI3NDQ6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmZmY3I0YmNzdXp6ZHF6ZWlkcTB5MmUwMw.flv
 #EXTINF:-1 tvg-id="" tvg-name="OGC Nice vs Toulouse FC" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/nice-450" group-title="Bia Ôm TV",00:00 19/12 ⚽ OGC Nice vs Toulouse FC (HÀU NƯỚNG) [hls]
 https://cdnhls.xbdbotv.live/live/MTk5MTI3NDQ6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmZmY3I0YmNzdXp6ZHF6ZWlkcTB5MmUwMw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Frosinone vs Lazio" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/frosinone-4070" group-title="Bia Ôm TV",00:30 19/12 ⚽ Frosinone vs Lazio (SAPPHIRE) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MTM0NjU6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmRzM2QzbWJ6OXM4bGxmenA5aHIxbW5udw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Frosinone vs Lazio" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/frosinone-4070" group-title="Bia Ôm TV",00:30 19/12 ⚽ Frosinone vs Lazio (SAPPHIRE) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MTM0NjU6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmRzM2QzbWJ6OXM4bGxmenA5aHIxbW5udw/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Frosinone vs Lazio" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/frosinone-4070" group-title="Bia Ôm TV",00:30 19/12 ⚽ Frosinone vs Lazio (NEM NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MTM0NjU6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmRiZGQ1am9oZHJ4dG94OWxxd3BlN2Viag.flv
 #EXTINF:-1 tvg-id="" tvg-name="Frosinone vs Lazio" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/frosinone-4070" group-title="Bia Ôm TV",00:30 19/12 ⚽ Frosinone vs Lazio (NEM NƯỚNG) [hls]
