@@ -1,20 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Melbourne City vs Melbourne Victory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-city-315" group-title="Bia Ôm TV",15:40 19/12 ⚽ Melbourne City vs Melbourne Victory (Wasabi) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3Nzk6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3Om5idG1wemQ4bW1xeXR5ZnNkNGtkMzNrcg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Melbourne City vs Melbourne Victory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-city-315" group-title="Bia Ôm TV",15:40 19/12 ⚽ Melbourne City vs Melbourne Victory (Wasabi) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3Nzk6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3Om5idG1wemQ4bW1xeXR5ZnNkNGtkMzNrcg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Brentford vs Newcastle United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236" group-title="Bia Ôm TV",19:30 19/12 ⚽ Brentford vs Newcastle United (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwNTE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnhkY3BkNWJsZWpnNGZrMHhsNzIyNDE4bw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Brentford vs Newcastle United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236" group-title="Bia Ôm TV",19:30 19/12 ⚽ Brentford vs Newcastle United (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNTE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnhkY3BkNWJsZWpnNGZrMHhsNzIyNDE4bw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Brentford vs Newcastle United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236" group-title="Bia Ôm TV",19:30 19/12 ⚽ Brentford vs Newcastle United (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwNTE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm9weDgyd3Rwb3FlcTRkNW9teWJxazAwMw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Brentford vs Newcastle United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236" group-title="Bia Ôm TV",19:30 19/12 ⚽ Brentford vs Newcastle United (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNTE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm9weDgyd3Rwb3FlcTRkNW9teWJxazAwMw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Brentford vs Newcastle United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236" group-title="Bia Ôm TV",19:30 19/12 ⚽ Brentford vs Newcastle United (333) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwNTE6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OnQwMnJkaGtibWR3eWtzeTd0azMxcWd2eA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Brentford vs Newcastle United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236" group-title="Bia Ôm TV",19:30 19/12 ⚽ Brentford vs Newcastle United (333) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNTE6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OnQwMnJkaGtibWR3eWtzeTd0azMxcWd2eA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sevilla vs Racing Santander" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sevilla-676" group-title="Bia Ôm TV",20:00 19/12 ⚽ Sevilla vs Racing Santander (ASAHI) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MzI1NzQ6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmNrNjRoMmRuZ2N5MHJtYzJidnZmaWdrcw.flv
 #EXTINF:-1 tvg-id="" tvg-name="Sevilla vs Racing Santander" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sevilla-676" group-title="Bia Ôm TV",20:00 19/12 ⚽ Sevilla vs Racing Santander (ASAHI) [hls]
