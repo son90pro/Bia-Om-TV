@@ -1,12 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="RB Leipzig vs Borussia Dortmund" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/rb-leipzig-277" group-title="Bia Ôm TV",00:30 20/12 ⚽ RB Leipzig vs Borussia Dortmund (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MzUwNzk6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmlobWVxMmRsZGk1dTJpa3l3aWZtdWhuYg.flv
-#EXTINF:-1 tvg-id="" tvg-name="RB Leipzig vs Borussia Dortmund" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/rb-leipzig-277" group-title="Bia Ôm TV",00:30 20/12 ⚽ RB Leipzig vs Borussia Dortmund (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MzUwNzk6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmlobWVxMmRsZGk1dTJpa3l3aWZtdWhuYg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="AS Roma vs Juventus" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/roma-37" group-title="Bia Ôm TV",02:45 20/12 ⚽ AS Roma vs Juventus (Wasabi) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MTM0NjE6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3Onlndm5pNXlkaDd0cmZpcHJpdHhqOWQ1eQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="AS Roma vs Juventus" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/roma-37" group-title="Bia Ôm TV",02:45 20/12 ⚽ AS Roma vs Juventus (Wasabi) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MTM0NjE6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3Onlndm5pNXlkaDd0cmZpcHJpdHhqOWQ1eQ/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="FC Barcelona vs Real Sociedad" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Bia Ôm TV",03:00 20/12 ⚽ FC Barcelona vs Real Sociedad (Vịt Nướng) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MzI1Nzg6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnh5N3cyOGZvN2lzbmRyN2w3bWplbzVycA.flv
 #EXTINF:-1 tvg-id="" tvg-name="FC Barcelona vs Real Sociedad" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Bia Ôm TV",03:00 20/12 ⚽ FC Barcelona vs Real Sociedad (Vịt Nướng) [hls]
