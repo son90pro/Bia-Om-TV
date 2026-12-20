@@ -1,16 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Adelaide United vs Newcastle Jets" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/adelaide-united-2967" group-title="Bia Ôm TV",15:00 20/12 ⚽ Adelaide United vs Newcastle Jets (Cá Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3Nzg6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnVxZTZ4eXR2c3VhMGpsZHludHgxYmk3MQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Adelaide United vs Newcastle Jets" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/adelaide-united-2967" group-title="Bia Ôm TV",15:00 20/12 ⚽ Adelaide United vs Newcastle Jets (Cá Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3Nzg6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnVxZTZ4eXR2c3VhMGpsZHludHgxYmk3MQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Trường Tươi Đồng Nai vs Sông Lam Nghệ An" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/truong-tuoi-ong-nai-128550" group-title="Bia Ôm TV",18:00 20/12 ⚽ Trường Tươi Đồng Nai vs Sông Lam Nghệ An (TÔM CHIÊN) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4NzI5Nzk6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnR4aTlrdGw5bjgzZHNuY2h0NGIxdW05bQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Trường Tươi Đồng Nai vs Sông Lam Nghệ An" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/truong-tuoi-ong-nai-128550" group-title="Bia Ôm TV",18:00 20/12 ⚽ Trường Tươi Đồng Nai vs Sông Lam Nghệ An (TÔM CHIÊN) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4NzI5Nzk6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnR4aTlrdGw5bjgzZHNuY2h0NGIxdW05bQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Fiorentina vs Bologna" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fiorentina-109" group-title="Bia Ôm TV",18:30 20/12 ⚽ Fiorentina vs Bologna (SAPPORO) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MTM0NjY6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmRhOGx1dmt0dnhqNXBnM3hvaTd5NnlobA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Fiorentina vs Bologna" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fiorentina-109" group-title="Bia Ôm TV",18:30 20/12 ⚽ Fiorentina vs Bologna (SAPPORO) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MTM0NjY6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmRhOGx1dmt0dnhqNXBnM3hvaTd5NnlobA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rayo Vallecano vs Málaga" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/rayo-vallecano-377" group-title="Bia Ôm TV",20:00 20/12 ⚽ Rayo Vallecano vs Málaga (Cá Nướng) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MzI1NzU6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnMwOWd5dmNodWZrYWdodTRrbXl6ZGRtZQ.flv
 #EXTINF:-1 tvg-id="" tvg-name="Rayo Vallecano vs Málaga" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/rayo-vallecano-377" group-title="Bia Ôm TV",20:00 20/12 ⚽ Rayo Vallecano vs Málaga (Cá Nướng) [hls]
