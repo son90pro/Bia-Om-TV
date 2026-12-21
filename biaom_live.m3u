@@ -1,23 +1,7 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Macarthur vs Central Coast Mariners" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/macarthur-252006" group-title="Bia Ôm TV",15:00 21/12 ⚽ Macarthur vs Central Coast Mariners (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3Nzc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmp1dWF2eWI0djd2YjYzMWdjZWEzbDFrNg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Macarthur vs Central Coast Mariners" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/macarthur-252006" group-title="Bia Ôm TV",15:00 21/12 ⚽ Macarthur vs Central Coast Mariners (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3Nzc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmp1dWF2eWI0djd2YjYzMWdjZWEzbDFrNg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Macarthur vs Central Coast Mariners" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/macarthur-252006" group-title="Bia Ôm TV",15:00 21/12 ⚽ Macarthur vs Central Coast Mariners (Cá Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3Nzc6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnBqbXI0OW81Z3JpdzJkZTBwdW10M3Boaw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Macarthur vs Central Coast Mariners" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/macarthur-252006" group-title="Bia Ôm TV",15:00 21/12 ⚽ Macarthur vs Central Coast Mariners (Cá Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3Nzc6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnBqbXI0OW81Z3JpdzJkZTBwdW10M3Boaw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Macarthur vs Central Coast Mariners" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/macarthur-252006" group-title="Bia Ôm TV",15:00 21/12 ⚽ Macarthur vs Central Coast Mariners (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3Nzc6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmdseXoyOXkwN2pqcWJrNXdjNTMwZjJxOQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Macarthur vs Central Coast Mariners" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/macarthur-252006" group-title="Bia Ôm TV",15:00 21/12 ⚽ Macarthur vs Central Coast Mariners (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3Nzc6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmdseXoyOXkwN2pqcWJrNXdjNTMwZjJxOQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Adhyaksa vs PSM" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/adhyaksa-274562" group-title="Bia Ôm TV",15:30 21/12 ⚽ Adhyaksa vs PSM (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM2MTg6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmFsZDI0NHN6c2NmZzc2NDRwaGw4bzA2dg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Adhyaksa vs PSM" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/adhyaksa-274562" group-title="Bia Ôm TV",15:30 21/12 ⚽ Adhyaksa vs PSM (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MTg6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmFsZDI0NHN6c2NmZzc2NDRwaGw4bzA2dg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Hải Phòng vs Công an TP.Hồ Chí Minh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hai-phong-15046" group-title="Bia Ôm TV",18:00 21/12 ⚽ Hải Phòng vs Công an TP.Hồ Chí Minh (NEM NƯỚNG) [flv]
+#EXTINF:-1 tvg-id="" tvg-name="Hải Phòng vs Công an TP.Hồ Chí Minh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hai-phong-15046" group-title="Bia Ôm TV",18:00 21/12 ⚽ Hải Phòng vs Công an TP.Hồ Chí Minh (HÀU NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk4NzI5ODE6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmFoOHduNzFvaWF2dmdvb3Rvcmh3eDl3bw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Hải Phòng vs Công an TP.Hồ Chí Minh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hai-phong-15046" group-title="Bia Ôm TV",18:00 21/12 ⚽ Hải Phòng vs Công an TP.Hồ Chí Minh (NEM NƯỚNG) [hls]
+#EXTINF:-1 tvg-id="" tvg-name="Hải Phòng vs Công an TP.Hồ Chí Minh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hai-phong-15046" group-title="Bia Ôm TV",18:00 21/12 ⚽ Hải Phòng vs Công an TP.Hồ Chí Minh (HÀU NƯỚNG) [hls]
 https://cdnhls.xbdbotv.live/live/MTk4NzI5ODE6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmFoOHduNzFvaWF2dmdvb3Rvcmh3eDl3bw/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="SHB Đà Nẵng vs Công an Hà Nội" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/shb-a-nang-15024" group-title="Bia Ôm TV",18:00 21/12 ⚽ SHB Đà Nẵng vs Công an Hà Nội (Cá Nướng) [flv]
 https://cdnflv.xbdbotv.live/live/MTk4NzI5ODI6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOml3MWh6MnVzZG55bGxlYXRjbnc3ZDBlMg.flv
