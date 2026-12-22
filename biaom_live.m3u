@@ -1,16 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="PSIM Yogyakarta vs Garudayaksa FC" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/psim-yogyakarta-27652" group-title="Bia Ôm TV",15:30 22/12 ⚽ PSIM Yogyakarta vs Garudayaksa FC (NEM NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM2MjA6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmRwMWliNjVreHI3bXUyMG05MTRkNzVpMw.flv
-#EXTINF:-1 tvg-id="" tvg-name="PSIM Yogyakarta vs Garudayaksa FC" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/psim-yogyakarta-27652" group-title="Bia Ôm TV",15:30 22/12 ⚽ PSIM Yogyakarta vs Garudayaksa FC (NEM NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MjA6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmRwMWliNjVreHI3bXUyMG05MTRkNzVpMw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Malut United vs PSS Sleman" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/malut-united-270737" group-title="Bia Ôm TV",15:30 22/12 ⚽ Malut United vs PSS Sleman (Cá Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM2MTk6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnd5dTZnN2g3Mm8zamdpNmZ0ZmdpMHU4YQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Malut United vs PSS Sleman" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/malut-united-270737" group-title="Bia Ôm TV",15:30 22/12 ⚽ Malut United vs PSS Sleman (Cá Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MTk6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnd5dTZnN2g3Mm8zamdpNmZ0ZmdpMHU4YQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Dewa United vs Bali United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/dewa-united-259106" group-title="Bia Ôm TV",15:30 22/12 ⚽ Dewa United vs Bali United (Wasabi) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM2MjE6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OnJnZGxic3M1aDRxZnM1a3lnejR0eHdzbw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Dewa United vs Bali United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/dewa-united-259106" group-title="Bia Ôm TV",15:30 22/12 ⚽ Dewa United vs Bali United (Wasabi) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MjE6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OnJnZGxic3M1aDRxZnM1a3lnejR0eHdzbw/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Hoàng Anh Gia Lai vs Hồng Lĩnh Hà Tĩnh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hoang-anh-gia-lai-2847" group-title="Bia Ôm TV",17:00 22/12 ⚽ Hoàng Anh Gia Lai vs Hồng Lĩnh Hà Tĩnh (HÀU NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk4NzI5ODY6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnkxbXEzb3FpMHFhNDhza3d6cWlrZDh6cA.flv
 #EXTINF:-1 tvg-id="" tvg-name="Hoàng Anh Gia Lai vs Hồng Lĩnh Hà Tĩnh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hoang-anh-gia-lai-2847" group-title="Bia Ôm TV",17:00 22/12 ⚽ Hoàng Anh Gia Lai vs Hồng Lĩnh Hà Tĩnh (HÀU NƯỚNG) [hls]
@@ -23,9 +11,9 @@ https://cdnhls.xbdbotv.live/live/MTk4NzI5ODc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Oms
 https://cdnflv.xbdbotv.live/live/MTk4NzI5ODc6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOmluc29vbG91ZTJwejFvcmk0bjhocWk2dA.flv
 #EXTINF:-1 tvg-id="" tvg-name="Ninh Bình vs Thể Công-Viettel" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ninh-binh-235488" group-title="Bia Ôm TV",18:00 22/12 ⚽ Ninh Bình vs Thể Công-Viettel (Cá Nướng) [hls]
 https://cdnhls.xbdbotv.live/live/MTk4NzI5ODc6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOmluc29vbG91ZTJwejFvcmk0bjhocWk2dA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Ninh Bình vs Thể Công-Viettel" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ninh-binh-235488" group-title="Bia Ôm TV",18:00 22/12 ⚽ Ninh Bình vs Thể Công-Viettel (Wasabi) [flv]
+#EXTINF:-1 tvg-id="" tvg-name="Ninh Bình vs Thể Công-Viettel" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ninh-binh-235488" group-title="Bia Ôm TV",18:00 22/12 ⚽ Ninh Bình vs Thể Công-Viettel (TÔM CHIÊN) [flv]
 https://cdnflv.xbdbotv.live/live/MTk4NzI5ODc6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OnBkcGM2d2g3Z3FqN3BkamQwb3lpcTFycw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Ninh Bình vs Thể Công-Viettel" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ninh-binh-235488" group-title="Bia Ôm TV",18:00 22/12 ⚽ Ninh Bình vs Thể Công-Viettel (Wasabi) [hls]
+#EXTINF:-1 tvg-id="" tvg-name="Ninh Bình vs Thể Công-Viettel" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ninh-binh-235488" group-title="Bia Ôm TV",18:00 22/12 ⚽ Ninh Bình vs Thể Công-Viettel (TÔM CHIÊN) [hls]
 https://cdnhls.xbdbotv.live/live/MTk4NzI5ODc6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OnBkcGM2d2g3Z3FqN3BkamQwb3lpcTFycw/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Persijap vs Persija" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persijap-15028" group-title="Bia Ôm TV",19:00 22/12 ⚽ Persijap vs Persija (Vịt Nướng) [flv]
 https://cdnflv.xbdbotv.live/live/MTk4MTM2MjM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnhtbndqMWtpa3V2ODV0OHZlcjd4a2VvYQ.flv
