@@ -1,32 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Persib vs Bhayangkara" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persib-10211" group-title="Bia Ôm TV",19:00 23/12 ⚽ Persib vs Bhayangkara (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM2MjU6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OnR5MWg2c3kxOWJtd3p0b2FwbnFidnljOA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Persib vs Bhayangkara" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persib-10211" group-title="Bia Ôm TV",19:00 23/12 ⚽ Persib vs Bhayangkara (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MjU6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OnR5MWg2c3kxOWJtd3p0b2FwbnFidnljOA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Al Ahli vs Al Nassr" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ahli-9908" group-title="Bia Ôm TV",23:00 23/12 ⚽ Al Ahli vs Al Nassr (Cá Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4OTcxOTE6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOmR5ZXg5ZWt3djVsOWs0ZzFrdjh0cHgxYQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Al Ahli vs Al Nassr" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ahli-9908" group-title="Bia Ôm TV",23:00 23/12 ⚽ Al Ahli vs Al Nassr (Cá Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4OTcxOTE6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOmR5ZXg5ZWt3djVsOWs0ZzFrdjh0cHgxYQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Al Ahli vs Al Nassr" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ahli-9908" group-title="Bia Ôm TV",23:00 23/12 ⚽ Al Ahli vs Al Nassr (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4OTcxOTE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnBmbGl2bmw2cHBqMXdlNWRiOGhqeWM2eQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Al Ahli vs Al Nassr" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ahli-9908" group-title="Bia Ôm TV",23:00 23/12 ⚽ Al Ahli vs Al Nassr (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4OTcxOTE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnBmbGl2bmw2cHBqMXdlNWRiOGhqeWM2eQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Al Ahli vs Al Nassr" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ahli-9908" group-title="Bia Ôm TV",23:00 23/12 ⚽ Al Ahli vs Al Nassr (TÔM CHIÊN) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4OTcxOTE6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnhvbjRyanRieG9oc3dhYW1tZHVzajZ6NA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Al Ahli vs Al Nassr" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ahli-9908" group-title="Bia Ôm TV",23:00 23/12 ⚽ Al Ahli vs Al Nassr (TÔM CHIÊN) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4OTcxOTE6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnhvbjRyanRieG9oc3dhYW1tZHVzajZ6NA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Galatasaray vs Muş Menderesspor" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/galatasaray-34" group-title="Bia Ôm TV",00:30 24/12 ⚽ Galatasaray vs Muş Menderesspor (NEM NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk5MTQwNTk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Om1hOGluaXFheXN2Ym1jazM0YjI3YzA2Mw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Galatasaray vs Muş Menderesspor" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/galatasaray-34" group-title="Bia Ôm TV",00:30 24/12 ⚽ Galatasaray vs Muş Menderesspor (NEM NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk5MTQwNTk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Om1hOGluaXFheXN2Ym1jazM0YjI3YzA2Mw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Galatasaray vs Muş Menderesspor" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/galatasaray-34" group-title="Bia Ôm TV",00:30 24/12 ⚽ Galatasaray vs Muş Menderesspor (Wasabi) [flv]
-https://cdnflv.xbdbotv.live/live/MTk5MTQwNTk6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OndsazFsYjFvNHp5bWpsYm5jZ2I0Z2d6NQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Galatasaray vs Muş Menderesspor" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/galatasaray-34" group-title="Bia Ôm TV",00:30 24/12 ⚽ Galatasaray vs Muş Menderesspor (Wasabi) [hls]
-https://cdnhls.xbdbotv.live/live/MTk5MTQwNTk6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OndsazFsYjFvNHp5bWpsYm5jZ2I0Z2d6NQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Galatasaray vs Muş Menderesspor" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/galatasaray-34" group-title="Bia Ôm TV",00:30 24/12 ⚽ Galatasaray vs Muş Menderesspor (TIGER) [flv]
-https://cdnflv.xbdbotv.live/live/MTk5MTQwNTk6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnZ3cTJkb2l3a3Z6cm91dzFibW96amgyYw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Galatasaray vs Muş Menderesspor" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/galatasaray-34" group-title="Bia Ôm TV",00:30 24/12 ⚽ Galatasaray vs Muş Menderesspor (TIGER) [hls]
-https://cdnhls.xbdbotv.live/live/MTk5MTQwNTk6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnZ3cTJkb2l3a3Z6cm91dzFibW96amgyYw/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Olympiacos F.C. vs AEK Athens" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/olympiacos-fc-602" group-title="Bia Ôm TV",01:00 24/12 ⚽ Olympiacos F.C. vs AEK Athens (HÀU NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3NjM4MTM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmN0eHgwOWo1ZXk5MmQ4bXV0bHdlOHczcQ.flv
 #EXTINF:-1 tvg-id="" tvg-name="Olympiacos F.C. vs AEK Athens" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/olympiacos-fc-602" group-title="Bia Ôm TV",01:00 24/12 ⚽ Olympiacos F.C. vs AEK Athens (HÀU NƯỚNG) [hls]
