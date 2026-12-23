@@ -1,39 +1,7 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Madura United vs Persita" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/madura-united-7188" group-title="Bia Ôm TV",15:30 23/12 ⚽ Madura United vs Persita (ASAHI) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM2MjY6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmxiNGtzYnhhdzZqdWtxenhlazVtOTM2aQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Madura United vs Persita" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/madura-united-7188" group-title="Bia Ôm TV",15:30 23/12 ⚽ Madura United vs Persita (ASAHI) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MjY6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmxiNGtzYnhhdzZqdWtxenhlazVtOTM2aQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Madura United vs Persita" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/madura-united-7188" group-title="Bia Ôm TV",15:30 23/12 ⚽ Madura United vs Persita (TÔM CHIÊN) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM2MjY6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmcxbXQ5Yzl6czdlMDYyanN1amZ4dmc0dg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Madura United vs Persita" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/madura-united-7188" group-title="Bia Ôm TV",15:30 23/12 ⚽ Madura United vs Persita (TÔM CHIÊN) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MjY6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmcxbXQ5Yzl6czdlMDYyanN1amZ4dmc0dg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sanfrecce Hiroshima vs Gamba Osaka" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sanfrecce-hiroshima-14738" group-title="Bia Ôm TV",16:30 23/12 ⚽ Sanfrecce Hiroshima vs Gamba Osaka (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk5MDUyMTg6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmswODBjbjI2aHY0d3c4MW1yeWM4ZW1iMA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Sanfrecce Hiroshima vs Gamba Osaka" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sanfrecce-hiroshima-14738" group-title="Bia Ôm TV",16:30 23/12 ⚽ Sanfrecce Hiroshima vs Gamba Osaka (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk5MDUyMTg6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmswODBjbjI2aHY0d3c4MW1yeWM4ZW1iMA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sanfrecce Hiroshima vs Gamba Osaka" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sanfrecce-hiroshima-14738" group-title="Bia Ôm TV",16:30 23/12 ⚽ Sanfrecce Hiroshima vs Gamba Osaka (Cá Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk5MDUyMTg6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnRpbTFuMzJidDAwc2FqNXhmcnBvcHhmaA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Sanfrecce Hiroshima vs Gamba Osaka" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sanfrecce-hiroshima-14738" group-title="Bia Ôm TV",16:30 23/12 ⚽ Sanfrecce Hiroshima vs Gamba Osaka (Cá Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk5MDUyMTg6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnRpbTFuMzJidDAwc2FqNXhmcnBvcHhmaA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sanfrecce Hiroshima vs Gamba Osaka" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sanfrecce-hiroshima-14738" group-title="Bia Ôm TV",16:30 23/12 ⚽ Sanfrecce Hiroshima vs Gamba Osaka (Wasabi) [flv]
-https://cdnflv.xbdbotv.live/live/MTk5MDUyMTg6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3Ond4Yzd5azk2ZHJrNHY2MWl6N3VkeDUzNw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Sanfrecce Hiroshima vs Gamba Osaka" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sanfrecce-hiroshima-14738" group-title="Bia Ôm TV",16:30 23/12 ⚽ Sanfrecce Hiroshima vs Gamba Osaka (Wasabi) [hls]
-https://cdnhls.xbdbotv.live/live/MTk5MDUyMTg6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3Ond4Yzd5azk2ZHJrNHY2MWl6N3VkeDUzNw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Machida Zelvia vs Kashiwa Reysol" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/machida-zelvia-9180" group-title="Bia Ôm TV",16:30 23/12 ⚽ Machida Zelvia vs Kashiwa Reysol (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk5MDUyMTk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOno5dGw0cnoyaTI5YjhyOXZvdHp1bWh4ZQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Machida Zelvia vs Kashiwa Reysol" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/machida-zelvia-9180" group-title="Bia Ôm TV",16:30 23/12 ⚽ Machida Zelvia vs Kashiwa Reysol (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk5MDUyMTk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOno5dGw0cnoyaTI5YjhyOXZvdHp1bWh4ZQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Yokohama vs Yokohama F. Marinos" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/yokohama-2503" group-title="Bia Ôm TV",17:00 23/12 ⚽ Yokohama vs Yokohama F. Marinos (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk5MDUyMjA6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnQ3ZnNocjNoZ2F1cWFpNHA5c3F1MW5vbQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Yokohama vs Yokohama F. Marinos" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/yokohama-2503" group-title="Bia Ôm TV",17:00 23/12 ⚽ Yokohama vs Yokohama F. Marinos (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk5MDUyMjA6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnQ3ZnNocjNoZ2F1cWFpNHA5c3F1MW5vbQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Shimizu S-Pulse vs Kashima Antlers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/shimizu-spulse-3663" group-title="Bia Ôm TV",17:00 23/12 ⚽ Shimizu S-Pulse vs Kashima Antlers (NEM NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk5MDUyMjE6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Om04ajB3N2Z2NmtuenR2Y2RrNWk4NXR4dA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Shimizu S-Pulse vs Kashima Antlers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/shimizu-spulse-3663" group-title="Bia Ôm TV",17:00 23/12 ⚽ Shimizu S-Pulse vs Kashima Antlers (NEM NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk5MDUyMjE6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Om04ajB3N2Z2NmtuenR2Y2RrNWk4NXR4dA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Persib vs Bhayangkara" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persib-10211" group-title="Bia Ôm TV",19:00 23/12 ⚽ Persib vs Bhayangkara (Wasabi) [flv]
+#EXTINF:-1 tvg-id="" tvg-name="Persib vs Bhayangkara" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persib-10211" group-title="Bia Ôm TV",19:00 23/12 ⚽ Persib vs Bhayangkara (HÀU NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk4MTM2MjU6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OnR5MWg2c3kxOWJtd3p0b2FwbnFidnljOA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Persib vs Bhayangkara" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persib-10211" group-title="Bia Ôm TV",19:00 23/12 ⚽ Persib vs Bhayangkara (Wasabi) [hls]
+#EXTINF:-1 tvg-id="" tvg-name="Persib vs Bhayangkara" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persib-10211" group-title="Bia Ôm TV",19:00 23/12 ⚽ Persib vs Bhayangkara (HÀU NƯỚNG) [hls]
 https://cdnhls.xbdbotv.live/live/MTk4MTM2MjU6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OnR5MWg2c3kxOWJtd3p0b2FwbnFidnljOA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Al Ahli vs Al Nassr" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ahli-9908" group-title="Bia Ôm TV",23:00 23/12 ⚽ Al Ahli vs Al Nassr (Cá Nướng) [flv]
 https://cdnflv.xbdbotv.live/live/MTk4OTcxOTE6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOmR5ZXg5ZWt3djVsOWs0ZzFrdjh0cHgxYQ.flv
