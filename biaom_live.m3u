@@ -1,12 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Borneo vs Arema" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borneo-3157" group-title="Bia Ôm TV",15:30 24/12 ⚽ Borneo vs Arema (Cá Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM2MjQ6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOmVsMnNrOWMxbmFoamk2OHlwcWhtenR0cQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Borneo vs Arema" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borneo-3157" group-title="Bia Ôm TV",15:30 24/12 ⚽ Borneo vs Arema (Cá Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MjQ6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOmVsMnNrOWMxbmFoamk2OHlwcWhtenR0cQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Lamphun Warrior vs Ratchaburi Mitrphol FC" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/lamphun-warrior-236690" group-title="Bia Ôm TV",19:00 24/12 ⚽ Lamphun Warrior vs Ratchaburi Mitrphol FC (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NjQ3NzI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOndxcTJscmxzcTU2ang3bGt1cnN1a3ozOA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Lamphun Warrior vs Ratchaburi Mitrphol FC" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/lamphun-warrior-236690" group-title="Bia Ôm TV",19:00 24/12 ⚽ Lamphun Warrior vs Ratchaburi Mitrphol FC (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NjQ3NzI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOndxcTJscmxzcTU2ang3bGt1cnN1a3ozOA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Trabzonspor vs Sebat Gençlikspor" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/trabzonspor-688" group-title="Bia Ôm TV",23:00 24/12 ⚽ Trabzonspor vs Sebat Gençlikspor (ASAHI) [flv]
 https://cdnflv.xbdbotv.live/live/MTk5MTQwNDc6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmplcGhxMGR3dTJ4ZGVoMnB2cDFmOXVpdw.flv
 #EXTINF:-1 tvg-id="" tvg-name="Trabzonspor vs Sebat Gençlikspor" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/trabzonspor-688" group-title="Bia Ôm TV",23:00 24/12 ⚽ Trabzonspor vs Sebat Gençlikspor (ASAHI) [hls]
