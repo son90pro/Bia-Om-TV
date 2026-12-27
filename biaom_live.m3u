@@ -1,21 +1,45 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Gent vs Antwerp" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gent-2402" group-title="Bia Ôm TV",00:30 28/12 ⚽ Gent vs Antwerp (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjU5NzU6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm92Y3FldnoxNXQyb2p5bDhxdGx1eDFzdA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Gent vs Antwerp" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gent-2402" group-title="Bia Ôm TV",00:30 28/12 ⚽ Gent vs Antwerp (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjU5NzU6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm92Y3FldnoxNXQyb2p5bDhxdGx1eDFzdA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sampdoria vs Hellas Verona" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sampdoria-522" group-title="Bia Ôm TV",01:30 28/12 ⚽ Sampdoria vs Hellas Verona (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Njg3MzE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm5xdXBoZ244NDFxODJ5bjluY3BmaXBoYw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Sampdoria vs Hellas Verona" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sampdoria-522" group-title="Bia Ôm TV",01:30 28/12 ⚽ Sampdoria vs Hellas Verona (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Njg3MzE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm5xdXBoZ244NDFxODJ5bjluY3BmaXBoYw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Crystal Palace vs Arsenal" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/crystal-palace-51" group-title="Bia Ôm TV",02:00 28/12 ⚽ Crystal Palace vs Arsenal (333) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwNDE6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OmdoZXMxb2Vxa29ueHphbnB4OHA3bnAxZQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Crystal Palace vs Arsenal" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/crystal-palace-51" group-title="Bia Ôm TV",02:00 28/12 ⚽ Crystal Palace vs Arsenal (333) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNDE6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OmdoZXMxb2Vxa29ueHphbnB4OHA3bnAxZQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Crystal Palace vs Arsenal" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/crystal-palace-51" group-title="Bia Ôm TV",02:00 28/12 ⚽ Crystal Palace vs Arsenal (SAPPORO) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwNDE6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOm42aHpvdHQ0MWE4eWlvYWNwcXRpYmV0Nw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Crystal Palace vs Arsenal" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/crystal-palace-51" group-title="Bia Ôm TV",02:00 28/12 ⚽ Crystal Palace vs Arsenal (SAPPORO) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNDE6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOm42aHpvdHQ0MWE4eWlvYWNwcXRpYmV0Nw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Crystal Palace vs Arsenal" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/crystal-palace-51" group-title="Bia Ôm TV",02:00 28/12 ⚽ Crystal Palace vs Arsenal (TÔM CHIÊN) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwNDE6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnQwMTM0cmFhcW1zd3JlMnhwNGxlamZtbQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Crystal Palace vs Arsenal" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/crystal-palace-51" group-title="Bia Ôm TV",02:00 28/12 ⚽ Crystal Palace vs Arsenal (TÔM CHIÊN) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNDE6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnQwMTM0cmFhcW1zd3JlMnhwNGxlamZtbQ/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:00 28/12 ⚽ Sydney vs Macarthur (HÀU NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3NTg3NzM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnlwaXF2a2x0ZDN5MWxxejJuMTB6OGRzYw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:00 28/12 ⚽ Sydney vs Macarthur (HÀU NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnlwaXF2a2x0ZDN5MWxxejJuMTB6OGRzYw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:00 28/12 ⚽ Sydney vs Macarthur (Vịt Nướng) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3NTg3NzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnczOHZ2cGZnZWwwb254dTZ6NXpxeXZ0Nw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:00 28/12 ⚽ Sydney vs Macarthur (Vịt Nướng) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnczOHZ2cGZnZWwwb254dTZ6NXpxeXZ0Nw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:00 28/12 ⚽ Sydney vs Macarthur (Lẩu Ếch) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3NTg3NzM6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnE0bTAybm81MjI2bHc3bGJra2E2MXNubw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:00 28/12 ⚽ Sydney vs Macarthur (Lẩu Ếch) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzM6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnE0bTAybm81MjI2bHc3bGJra2E2MXNubw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Arema vs Persita" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arema-12306" group-title="Bia Ôm TV",15:30 28/12 ⚽ Arema vs Persita (NEM NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4MTM2MzM6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnU1aGYwYzF4ZmZjbnQ3bnUwaDRhaG4zMw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Arema vs Persita" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arema-12306" group-title="Bia Ôm TV",15:30 28/12 ⚽ Arema vs Persita (NEM NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4MTM2MzM6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnU1aGYwYzF4ZmZjbnQ3bnUwaDRhaG4zMw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Arema vs Persita" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arema-12306" group-title="Bia Ôm TV",15:30 28/12 ⚽ Arema vs Persita (ASAHI) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4MTM2MzM6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmJtMml6N2s2MmwyY2xiZ2Y3enhtOG91OA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Arema vs Persita" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arema-12306" group-title="Bia Ôm TV",15:30 28/12 ⚽ Arema vs Persita (ASAHI) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4MTM2MzM6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmJtMml6N2s2MmwyY2xiZ2Y3enhtOG91OA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Borneo vs Madura United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borneo-3157" group-title="Bia Ôm TV",19:00 28/12 ⚽ Borneo vs Madura United (TIGER) [flv]
+https://cdnflv.xbdbotv.live/live/MTk4MTM2MzI6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnlyYjV5NjhzY3d5dDRybGlmYXBhNXNocg.flv
+#EXTINF:-1 tvg-id="" tvg-name="Borneo vs Madura United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borneo-3157" group-title="Bia Ôm TV",19:00 28/12 ⚽ Borneo vs Madura United (TIGER) [hls]
+https://cdnhls.xbdbotv.live/live/MTk4MTM2MzI6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnlyYjV5NjhzY3d5dDRybGlmYXBhNXNocg/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Marítimo vs Sporting Braga" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/maritimo-5931" group-title="Bia Ôm TV",01:00 29/12 ⚽ Marítimo vs Sporting Braga (NEM NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MzY3MTk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnFleWdmempubTBnMTd5d2JzdzcyczJxNg.flv
+#EXTINF:-1 tvg-id="" tvg-name="Marítimo vs Sporting Braga" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/maritimo-5931" group-title="Bia Ôm TV",01:00 29/12 ⚽ Marítimo vs Sporting Braga (NEM NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MzY3MTk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnFleWdmempubTBnMTd5d2JzdzcyczJxNg/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Gil Vicente vs Arouca" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gil-vicente-364" group-title="Bia Ôm TV",01:45 29/12 ⚽ Gil Vicente vs Arouca (HÀU NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MzY3MjA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm9iMHFkZmx2YnNoc2NxMWR2OGNndzFqbA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Gil Vicente vs Arouca" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gil-vicente-364" group-title="Bia Ôm TV",01:45 29/12 ⚽ Gil Vicente vs Arouca (HÀU NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MzY3MjA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm9iMHFkZmx2YnNoc2NxMWR2OGNndzFqbA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Porto vs Nacional" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Bia Ôm TV",03:45 29/12 ⚽ Porto vs Nacional (Lẩu Ếch) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MzY3MTc6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmZjYnY0cmoyOWI1Y3lkZ3h1a3h2ZHNsZA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Porto vs Nacional" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Bia Ôm TV",03:45 29/12 ⚽ Porto vs Nacional (Lẩu Ếch) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MzY3MTc6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmZjYnY0cmoyOWI1Y3lkZ3h1a3h2ZHNsZA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Porto vs Nacional" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Bia Ôm TV",03:45 29/12 ⚽ Porto vs Nacional (Vịt Nướng) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MzY3MTc6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnoxMWFubHZjZ2d1dWw0NWE0ZWJjZW56dw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Porto vs Nacional" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Bia Ôm TV",03:45 29/12 ⚽ Porto vs Nacional (Vịt Nướng) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MzY3MTc6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnoxMWFubHZjZ2d1dWw0NWE0ZWJjZW56dw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Porto vs Nacional" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Bia Ôm TV",03:45 29/12 ⚽ Porto vs Nacional (NEM NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MzY3MTc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmRidHpsNTRza28xdG1lZWE2MXpmY2Nvdg.flv
+#EXTINF:-1 tvg-id="" tvg-name="Porto vs Nacional" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Bia Ôm TV",03:45 29/12 ⚽ Porto vs Nacional (NEM NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MzY3MTc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmRidHpsNTRza28xdG1lZWE2MXpmY2Nvdg/index.m3u8
