@@ -1,23 +1,11 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Melbourne City vs Auckland" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-city-315" group-title="Bia Ôm TV",14:00 27/12 ⚽ Melbourne City vs Auckland (Cá Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3NzU6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnpxajByZ2xxOXhvb2pkcDNsbmZwa3JiZw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Melbourne City vs Auckland" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-city-315" group-title="Bia Ôm TV",14:00 27/12 ⚽ Melbourne City vs Auckland (Cá Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3NzU6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnpxajByZ2xxOXhvb2pkcDNsbmZwa3JiZw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Bhayangkara vs Persik Kediri" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bhayangkara-5631" group-title="Bia Ôm TV",15:30 27/12 ⚽ Bhayangkara vs Persik Kediri (ASAHI) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM2MzQ6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om4xcW9qNmNpazdiYmFzY3VvanBsMG9jcQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Bhayangkara vs Persik Kediri" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/bhayangkara-5631" group-title="Bia Ôm TV",15:30 27/12 ⚽ Bhayangkara vs Persik Kediri (ASAHI) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MzQ6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om4xcW9qNmNpazdiYmFzY3VvanBsMG9jcQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Adelaide United vs Central Coast Mariners" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/adelaide-united-2967" group-title="Bia Ôm TV",16:00 27/12 ⚽ Adelaide United vs Central Coast Mariners (Wasabi) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3NzQ6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OmRzMmZkbmk0ZGM1emJiNnRidDNkNmo2OA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Adelaide United vs Central Coast Mariners" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/adelaide-united-2967" group-title="Bia Ôm TV",16:00 27/12 ⚽ Adelaide United vs Central Coast Mariners (Wasabi) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3NzQ6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OmRzMmZkbmk0ZGM1emJiNnRidDNkNmo2OA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Persib vs PSIM Yogyakarta" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persib-10211" group-title="Bia Ôm TV",19:00 27/12 ⚽ Persib vs PSIM Yogyakarta (Lẩu Ếch) [flv]
 https://cdnflv.xbdbotv.live/live/MTk4MTM2MzU6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOm9yeDMzcmpoM200dG81Y3ZtY3ExNmtkMg.flv
 #EXTINF:-1 tvg-id="" tvg-name="Persib vs PSIM Yogyakarta" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/persib-10211" group-title="Bia Ôm TV",19:00 27/12 ⚽ Persib vs PSIM Yogyakarta (Lẩu Ếch) [hls]
 https://cdnhls.xbdbotv.live/live/MTk4MTM2MzU6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOm9yeDMzcmpoM200dG81Y3ZtY3ExNmtkMg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Anderlecht vs Sint-Truiden" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/anderlecht-2555" group-title="Bia Ôm TV",19:30 27/12 ⚽ Anderlecht vs Sint-Truiden (Cá Nướng) [flv]
+#EXTINF:-1 tvg-id="" tvg-name="Anderlecht vs Sint-Truiden" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/anderlecht-2555" group-title="Bia Ôm TV",19:30 27/12 ⚽ Anderlecht vs Sint-Truiden (TÔM CHIÊN) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MjU5NzI6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnlzM3Q2ZnQzazJoMnBzbzY1NDF1bGUxcg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Anderlecht vs Sint-Truiden" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/anderlecht-2555" group-title="Bia Ôm TV",19:30 27/12 ⚽ Anderlecht vs Sint-Truiden (Cá Nướng) [hls]
+#EXTINF:-1 tvg-id="" tvg-name="Anderlecht vs Sint-Truiden" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/anderlecht-2555" group-title="Bia Ôm TV",19:30 27/12 ⚽ Anderlecht vs Sint-Truiden (TÔM CHIÊN) [hls]
 https://cdnhls.xbdbotv.live/live/MTk3MjU5NzI6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnlzM3Q2ZnQzazJoMnBzbzY1NDF1bGUxcg/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Coventry City vs Chelsea" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/coventry-city-117" group-title="Bia Ôm TV",21:00 27/12 ⚽ Coventry City vs Chelsea (Vịt Nướng) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MjIwNDI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOngzMzEwcmE5Z3Z4b3lrdTJ3aDh0NjF6eQ.flv
