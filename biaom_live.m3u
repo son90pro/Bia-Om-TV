@@ -1,28 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:00 28/12 ⚽ Sydney vs Macarthur (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3NzM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnlwaXF2a2x0ZDN5MWxxejJuMTB6OGRzYw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:00 28/12 ⚽ Sydney vs Macarthur (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3NzM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnlwaXF2a2x0ZDN5MWxxejJuMTB6OGRzYw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:00 28/12 ⚽ Sydney vs Macarthur (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3NzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnczOHZ2cGZnZWwwb254dTZ6NXpxeXZ0Nw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:00 28/12 ⚽ Sydney vs Macarthur (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3NzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnczOHZ2cGZnZWwwb254dTZ6NXpxeXZ0Nw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:00 28/12 ⚽ Sydney vs Macarthur (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3NzM6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnE0bTAybm81MjI2bHc3bGJra2E2MXNubw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Sydney vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Bia Ôm TV",15:00 28/12 ⚽ Sydney vs Macarthur (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3NzM6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnE0bTAybm81MjI2bHc3bGJra2E2MXNubw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Arema vs Persita" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arema-12306" group-title="Bia Ôm TV",15:30 28/12 ⚽ Arema vs Persita (NEM NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM2MzM6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnU1aGYwYzF4ZmZjbnQ3bnUwaDRhaG4zMw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Arema vs Persita" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arema-12306" group-title="Bia Ôm TV",15:30 28/12 ⚽ Arema vs Persita (NEM NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MzM6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnU1aGYwYzF4ZmZjbnQ3bnUwaDRhaG4zMw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Arema vs Persita" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arema-12306" group-title="Bia Ôm TV",15:30 28/12 ⚽ Arema vs Persita (ASAHI) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM2MzM6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmJtMml6N2s2MmwyY2xiZ2Y3enhtOG91OA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Arema vs Persita" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arema-12306" group-title="Bia Ôm TV",15:30 28/12 ⚽ Arema vs Persita (ASAHI) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MzM6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmJtMml6N2s2MmwyY2xiZ2Y3enhtOG91OA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Borneo vs Madura United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borneo-3157" group-title="Bia Ôm TV",19:00 28/12 ⚽ Borneo vs Madura United (TIGER) [flv]
-https://cdnflv.xbdbotv.live/live/MTk4MTM2MzI6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnlyYjV5NjhzY3d5dDRybGlmYXBhNXNocg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Borneo vs Madura United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borneo-3157" group-title="Bia Ôm TV",19:00 28/12 ⚽ Borneo vs Madura United (TIGER) [hls]
-https://cdnhls.xbdbotv.live/live/MTk4MTM2MzI6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnlyYjV5NjhzY3d5dDRybGlmYXBhNXNocg/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Marítimo vs Sporting Braga" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/maritimo-5931" group-title="Bia Ôm TV",01:00 29/12 ⚽ Marítimo vs Sporting Braga (NEM NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MzY3MTk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnFleWdmempubTBnMTd5d2JzdzcyczJxNg.flv
 #EXTINF:-1 tvg-id="" tvg-name="Marítimo vs Sporting Braga" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/maritimo-5931" group-title="Bia Ôm TV",01:00 29/12 ⚽ Marítimo vs Sporting Braga (NEM NƯỚNG) [hls]
