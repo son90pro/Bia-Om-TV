@@ -1,16 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Melbourne Victory vs Wellington Phoenix" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-victory-958" group-title="Bia Ôm TV",15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (TÔM CHIÊN) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3NzI6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmwzYXBkams2aTc5dW82bGdvbnpyMnE3cw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Melbourne Victory vs Wellington Phoenix" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-victory-958" group-title="Bia Ôm TV",15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (TÔM CHIÊN) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3NzI6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmwzYXBkams2aTc5dW82bGdvbnpyMnE3cw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Melbourne Victory vs Wellington Phoenix" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-victory-958" group-title="Bia Ôm TV",15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (SAPPORO) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3NzI6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmJ1MjA1bDNwbW5kcmJzZnJkODZ1c2VtbA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Melbourne Victory vs Wellington Phoenix" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-victory-958" group-title="Bia Ôm TV",15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (SAPPORO) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3NzI6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmJ1MjA1bDNwbW5kcmJzZnJkODZ1c2VtbA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Melbourne Victory vs Wellington Phoenix" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-victory-958" group-title="Bia Ôm TV",15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (ASAHI) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3NzI6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om13N2JycHY5NHVhOGxqcGNtbXVua2ZycA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Melbourne Victory vs Wellington Phoenix" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-victory-958" group-title="Bia Ôm TV",15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (ASAHI) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3NzI6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om13N2JycHY5NHVhOGxqcGNtbXVua2ZycA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Wrexham vs Blackburn Rovers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/wrexham-283" group-title="Bia Ôm TV",01:00 30/12 ⚽ Wrexham vs Blackburn Rovers (Lẩu Ếch) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3Mjg4Nzk6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmVmem8yenlvajl2c21tczVpN3AzeHUzcA.flv
 #EXTINF:-1 tvg-id="" tvg-name="Wrexham vs Blackburn Rovers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/wrexham-283" group-title="Bia Ôm TV",01:00 30/12 ⚽ Wrexham vs Blackburn Rovers (Lẩu Ếch) [hls]
