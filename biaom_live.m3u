@@ -1,21 +1,49 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Marítimo vs Sporting Braga" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/maritimo-5931" group-title="Bia Ôm TV",01:00 29/12 ⚽ Marítimo vs Sporting Braga (NEM NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MzY3MTk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnFleWdmempubTBnMTd5d2JzdzcyczJxNg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Marítimo vs Sporting Braga" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/maritimo-5931" group-title="Bia Ôm TV",01:00 29/12 ⚽ Marítimo vs Sporting Braga (NEM NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MzY3MTk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnFleWdmempubTBnMTd5d2JzdzcyczJxNg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Gil Vicente vs Arouca" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gil-vicente-364" group-title="Bia Ôm TV",01:45 29/12 ⚽ Gil Vicente vs Arouca (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MzY3MjA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm9iMHFkZmx2YnNoc2NxMWR2OGNndzFqbA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Gil Vicente vs Arouca" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gil-vicente-364" group-title="Bia Ôm TV",01:45 29/12 ⚽ Gil Vicente vs Arouca (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MzY3MjA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm9iMHFkZmx2YnNoc2NxMWR2OGNndzFqbA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Porto vs Nacional" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Bia Ôm TV",03:45 29/12 ⚽ Porto vs Nacional (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MzY3MTc6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmZjYnY0cmoyOWI1Y3lkZ3h1a3h2ZHNsZA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Porto vs Nacional" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Bia Ôm TV",03:45 29/12 ⚽ Porto vs Nacional (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MzY3MTc6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmZjYnY0cmoyOWI1Y3lkZ3h1a3h2ZHNsZA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Porto vs Nacional" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Bia Ôm TV",03:45 29/12 ⚽ Porto vs Nacional (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MzY3MTc6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnoxMWFubHZjZ2d1dWw0NWE0ZWJjZW56dw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Porto vs Nacional" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Bia Ôm TV",03:45 29/12 ⚽ Porto vs Nacional (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MzY3MTc6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnoxMWFubHZjZ2d1dWw0NWE0ZWJjZW56dw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Porto vs Nacional" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Bia Ôm TV",03:45 29/12 ⚽ Porto vs Nacional (NEM NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MzY3MTc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmRidHpsNTRza28xdG1lZWE2MXpmY2Nvdg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Porto vs Nacional" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Bia Ôm TV",03:45 29/12 ⚽ Porto vs Nacional (NEM NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MzY3MTc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmRidHpsNTRza28xdG1lZWE2MXpmY2Nvdg/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Melbourne Victory vs Wellington Phoenix" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-victory-958" group-title="Bia Ôm TV",15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (TÔM CHIÊN) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3NTg3NzI6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmwzYXBkams2aTc5dW82bGdvbnpyMnE3cw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Melbourne Victory vs Wellington Phoenix" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-victory-958" group-title="Bia Ôm TV",15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (TÔM CHIÊN) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzI6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmwzYXBkams2aTc5dW82bGdvbnpyMnE3cw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Melbourne Victory vs Wellington Phoenix" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-victory-958" group-title="Bia Ôm TV",15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (SAPPORO) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3NTg3NzI6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmJ1MjA1bDNwbW5kcmJzZnJkODZ1c2VtbA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Melbourne Victory vs Wellington Phoenix" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-victory-958" group-title="Bia Ôm TV",15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (SAPPORO) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzI6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmJ1MjA1bDNwbW5kcmJzZnJkODZ1c2VtbA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Melbourne Victory vs Wellington Phoenix" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-victory-958" group-title="Bia Ôm TV",15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (ASAHI) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3NTg3NzI6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om13N2JycHY5NHVhOGxqcGNtbXVua2ZycA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Melbourne Victory vs Wellington Phoenix" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/melbourne-victory-958" group-title="Bia Ôm TV",15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (ASAHI) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzI6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om13N2JycHY5NHVhOGxqcGNtbXVua2ZycA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Wrexham vs Blackburn Rovers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/wrexham-283" group-title="Bia Ôm TV",01:00 30/12 ⚽ Wrexham vs Blackburn Rovers (Lẩu Ếch) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3Mjg4Nzk6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmVmem8yenlvajl2c21tczVpN3AzeHUzcA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Wrexham vs Blackburn Rovers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/wrexham-283" group-title="Bia Ôm TV",01:00 30/12 ⚽ Wrexham vs Blackburn Rovers (Lẩu Ếch) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3Mjg4Nzk6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmVmem8yenlvajl2c21tczVpN3AzeHUzcA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Wrexham vs Blackburn Rovers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/wrexham-283" group-title="Bia Ôm TV",01:00 30/12 ⚽ Wrexham vs Blackburn Rovers (NEM NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3Mjg4Nzk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnlicnRsc29sNDcwcDBteGU3a3J4Y252Yw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Wrexham vs Blackburn Rovers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/wrexham-283" group-title="Bia Ôm TV",01:00 30/12 ⚽ Wrexham vs Blackburn Rovers (NEM NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3Mjg4Nzk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnlicnRsc29sNDcwcDBteGU3a3J4Y252Yw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Wrexham vs Blackburn Rovers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/wrexham-283" group-title="Bia Ôm TV",01:00 30/12 ⚽ Wrexham vs Blackburn Rovers (TÔM CHIÊN) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3Mjg4Nzk6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnY0enQ5ejIwNTd6ajg1d2IzZ3IwZTV4dg.flv
+#EXTINF:-1 tvg-id="" tvg-name="Wrexham vs Blackburn Rovers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/wrexham-283" group-title="Bia Ôm TV",01:00 30/12 ⚽ Wrexham vs Blackburn Rovers (TÔM CHIÊN) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3Mjg4Nzk6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnY0enQ5ejIwNTd6ajg1d2IzZ3IwZTV4dg/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Tottenham Hotspur vs Brighton & Hove Albion" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/tottenham-hotspur-6" group-title="Bia Ôm TV",02:30 30/12 ⚽ Tottenham Hotspur vs Brighton & Hove Albion (TIGER) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjIwMjQ6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmIzbXRiM2dvY255NTdycDJtaHhjaDRodg.flv
+#EXTINF:-1 tvg-id="" tvg-name="Tottenham Hotspur vs Brighton & Hove Albion" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/tottenham-hotspur-6" group-title="Bia Ôm TV",02:30 30/12 ⚽ Tottenham Hotspur vs Brighton & Hove Albion (TIGER) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMjQ6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmIzbXRiM2dvY255NTdycDJtaHhjaDRodg/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Hull City vs Leeds United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hull-city-22" group-title="Bia Ôm TV",02:30 30/12 ⚽ Hull City vs Leeds United (Vịt Nướng) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjIwMjg6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm5oaXJjZWxjYzZ5MjhmaWJmNjQ5dXk1dQ.flv
+#EXTINF:-1 tvg-id="" tvg-name="Hull City vs Leeds United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/hull-city-22" group-title="Bia Ôm TV",02:30 30/12 ⚽ Hull City vs Leeds United (Vịt Nướng) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMjg6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm5oaXJjZWxjYzZ5MjhmaWJmNjQ5dXk1dQ/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Southampton vs West Ham United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/southampton-65" group-title="Bia Ôm TV",03:15 30/12 ⚽ Southampton vs West Ham United (NEM NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3Mjg4ODM6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OndqajR1MWdxbDFoNWdpYWwwM2lrNW41eQ.flv
+#EXTINF:-1 tvg-id="" tvg-name="Southampton vs West Ham United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/southampton-65" group-title="Bia Ôm TV",03:15 30/12 ⚽ Southampton vs West Ham United (NEM NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3Mjg4ODM6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OndqajR1MWdxbDFoNWdpYWwwM2lrNW41eQ/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Everton vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/everton-13" group-title="Bia Ôm TV",03:15 30/12 ⚽ Everton vs Manchester City (TÔM CHIÊN) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjIwMzA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onl1ZW1sMnN0YXo3NTdreWpld2dtNDR1aA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Everton vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/everton-13" group-title="Bia Ôm TV",03:15 30/12 ⚽ Everton vs Manchester City (TÔM CHIÊN) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMzA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onl1ZW1sMnN0YXo3NTdreWpld2dtNDR1aA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Everton vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/everton-13" group-title="Bia Ôm TV",03:15 30/12 ⚽ Everton vs Manchester City (SAPPORO) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjIwMzA6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnBwcWwya2Rybmh1bXZ1azc3NzZxbW50aw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Everton vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/everton-13" group-title="Bia Ôm TV",03:15 30/12 ⚽ Everton vs Manchester City (SAPPORO) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMzA6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnBwcWwya2Rybmh1bXZ1azc3NzZxbW50aw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Everton vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/everton-13" group-title="Bia Ôm TV",03:15 30/12 ⚽ Everton vs Manchester City (ASAHI) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjIwMzA6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmQwN2JpZWN5NG9id2h1eTFjOXJ5aGljNQ.flv
+#EXTINF:-1 tvg-id="" tvg-name="Everton vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/everton-13" group-title="Bia Ôm TV",03:15 30/12 ⚽ Everton vs Manchester City (ASAHI) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMzA6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmQwN2JpZWN5NG9id2h1eTFjOXJ5aGljNQ/index.m3u8
