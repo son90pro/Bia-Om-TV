@@ -1,21 +1,49 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Southampton vs West Ham United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/southampton-65" group-title="Bia Ôm TV",03:15 30/12 ⚽ Southampton vs West Ham United (NEM NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Mjg4ODM6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OndqajR1MWdxbDFoNWdpYWwwM2lrNW41eQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Southampton vs West Ham United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/southampton-65" group-title="Bia Ôm TV",03:15 30/12 ⚽ Southampton vs West Ham United (NEM NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Mjg4ODM6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OndqajR1MWdxbDFoNWdpYWwwM2lrNW41eQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Everton vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/everton-13" group-title="Bia Ôm TV",03:15 30/12 ⚽ Everton vs Manchester City (TÔM CHIÊN) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwMzA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onl1ZW1sMnN0YXo3NTdreWpld2dtNDR1aA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Everton vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/everton-13" group-title="Bia Ôm TV",03:15 30/12 ⚽ Everton vs Manchester City (TÔM CHIÊN) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwMzA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onl1ZW1sMnN0YXo3NTdreWpld2dtNDR1aA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Everton vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/everton-13" group-title="Bia Ôm TV",03:15 30/12 ⚽ Everton vs Manchester City (SAPPORO) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwMzA6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnBwcWwya2Rybmh1bXZ1azc3NzZxbW50aw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Everton vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/everton-13" group-title="Bia Ôm TV",03:15 30/12 ⚽ Everton vs Manchester City (SAPPORO) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwMzA6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnBwcWwya2Rybmh1bXZ1azc3NzZxbW50aw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Everton vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/everton-13" group-title="Bia Ôm TV",03:15 30/12 ⚽ Everton vs Manchester City (ASAHI) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwMzA6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmQwN2JpZWN5NG9id2h1eTFjOXJ5aGljNQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Everton vs Manchester City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/everton-13" group-title="Bia Ôm TV",03:15 30/12 ⚽ Everton vs Manchester City (ASAHI) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwMzA6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmQwN2JpZWN5NG9id2h1eTFjOXJ5aGljNQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Benfica vs Sporting CP" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/benfica-605" group-title="Bia Ôm TV",03:45 30/12 ⚽ Benfica vs Sporting CP (Lẩu Ếch) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MzY3MTU6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnFiZXVpNGUwazUya2piOTJrcXJvY2t4cw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Benfica vs Sporting CP" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/benfica-605" group-title="Bia Ôm TV",03:45 30/12 ⚽ Benfica vs Sporting CP (Lẩu Ếch) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MzY3MTU6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnFiZXVpNGUwazUya2piOTJrcXJvY2t4cw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Brisbane Roar vs Perth Glory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brisbane-roar-1238" group-title="Bia Ôm TV",15:40 30/12 ⚽ Brisbane Roar vs Perth Glory (HÀU NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3NTg3NzE6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnprazZlZ3V4bWZ4OGJ3amJubjVpeXRuZA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Brisbane Roar vs Perth Glory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brisbane-roar-1238" group-title="Bia Ôm TV",15:40 30/12 ⚽ Brisbane Roar vs Perth Glory (HÀU NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzE6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnprazZlZ3V4bWZ4OGJ3amJubjVpeXRuZA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Brisbane Roar vs Perth Glory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brisbane-roar-1238" group-title="Bia Ôm TV",15:40 30/12 ⚽ Brisbane Roar vs Perth Glory (333) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3NTg3NzE6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OnJxZ3J4YmpvNjN0ZjR2bnphNDU2NnptMA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Brisbane Roar vs Perth Glory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brisbane-roar-1238" group-title="Bia Ôm TV",15:40 30/12 ⚽ Brisbane Roar vs Perth Glory (333) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzE6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OnJxZ3J4YmpvNjN0ZjR2bnphNDU2NnptMA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Brisbane Roar vs Perth Glory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brisbane-roar-1238" group-title="Bia Ôm TV",15:40 30/12 ⚽ Brisbane Roar vs Perth Glory (NEM NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3NTg3NzE6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnF3bmF4a3c5Z3F6ZGIxcHBkdTB3ZDl5Nw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Brisbane Roar vs Perth Glory" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brisbane-roar-1238" group-title="Bia Ôm TV",15:40 30/12 ⚽ Brisbane Roar vs Perth Glory (NEM NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzE6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnF3bmF4a3c5Z3F6ZGIxcHBkdTB3ZDl5Nw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Singha Chiangrai United vs Port FC" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/singha-chiangrai-united-8295" group-title="Bia Ôm TV",18:00 30/12 ⚽ Singha Chiangrai United vs Port FC (Vịt Nướng) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3NjQ4MzI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmhmMTQwaWNsb2kyemthMmllaWdhbmZnOA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Singha Chiangrai United vs Port FC" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/singha-chiangrai-united-8295" group-title="Bia Ôm TV",18:00 30/12 ⚽ Singha Chiangrai United vs Port FC (Vịt Nướng) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3NjQ4MzI6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmhmMTQwaWNsb2kyemthMmllaWdhbmZnOA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Buriram United vs BG Pathum United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/buriram-united-6809" group-title="Bia Ôm TV",18:00 30/12 ⚽ Buriram United vs BG Pathum United (HÀU NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3NjQ4MTc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnVod3pkNDl5a2JhNnM3NGE0b3owazU0dA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Buriram United vs BG Pathum United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/buriram-united-6809" group-title="Bia Ôm TV",18:00 30/12 ⚽ Buriram United vs BG Pathum United (HÀU NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3NjQ4MTc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnVod3pkNDl5a2JhNnM3NGE0b3owazU0dA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Newcastle United vs Nottingham Forest" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/newcastle-united-20" group-title="Bia Ôm TV",02:30 31/12 ⚽ Newcastle United vs Nottingham Forest (BIA LẠC ĐÀ) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjIwMjU6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOmlocDF6NWE1NGVocWU0MDZ2NmFiNHYyNw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Newcastle United vs Nottingham Forest" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/newcastle-united-20" group-title="Bia Ôm TV",02:30 31/12 ⚽ Newcastle United vs Nottingham Forest (BIA LẠC ĐÀ) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMjU6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOmlocDF6NWE1NGVocWU0MDZ2NmFiNHYyNw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fulham vs Arsenal" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fulham-11" group-title="Bia Ôm TV",02:30 31/12 ⚽ Fulham vs Arsenal (TIGER) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjIwMjk6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnNrbjFzanE5bWp1NHhvZ2I4OXdiOWY0ZQ.flv
+#EXTINF:-1 tvg-id="" tvg-name="Fulham vs Arsenal" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fulham-11" group-title="Bia Ôm TV",02:30 31/12 ⚽ Fulham vs Arsenal (TIGER) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMjk6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnNrbjFzanE5bWp1NHhvZ2I4OXdiOWY0ZQ/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs Sunderland" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",02:30 31/12 ⚽ Manchester United vs Sunderland (NEM NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjIwMjY6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnpxdDhzM2Y0bGxwNXcwaXNsenV1ajN6MA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs Sunderland" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",02:30 31/12 ⚽ Manchester United vs Sunderland (NEM NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMjY6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnpxdDhzM2Y0bGxwNXcwaXNsenV1ajN6MA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs Sunderland" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",02:30 31/12 ⚽ Manchester United vs Sunderland (SAPPORO) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjIwMjY6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnFwYmF5cTByNnpzZTlteHl6c3FpeHdqeA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs Sunderland" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",02:30 31/12 ⚽ Manchester United vs Sunderland (SAPPORO) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMjY6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnFwYmF5cTByNnpzZTlteHl6c3FpeHdqeA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs Sunderland" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",02:30 31/12 ⚽ Manchester United vs Sunderland (TÔM CHIÊN) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjIwMjY6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnZ0OHppenJ2ZDNxbXZ4ZXp1Z2djdXRiZg.flv
+#EXTINF:-1 tvg-id="" tvg-name="Manchester United vs Sunderland" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/manchester-united-14" group-title="Bia Ôm TV",02:30 31/12 ⚽ Manchester United vs Sunderland (TÔM CHIÊN) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMjY6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnZ0OHppenJ2ZDNxbXZ4ZXp1Z2djdXRiZg/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ipswich Town vs Chelsea" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ipswich-town-116" group-title="Bia Ôm TV",03:15 31/12 ⚽ Ipswich Town vs Chelsea (HÀU NƯỚNG) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjIwMjc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm1mM2R1Zmd6NGNocnhua3Q3dW00aXJkdw.flv
+#EXTINF:-1 tvg-id="" tvg-name="Ipswich Town vs Chelsea" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/ipswich-town-116" group-title="Bia Ôm TV",03:15 31/12 ⚽ Ipswich Town vs Chelsea (HÀU NƯỚNG) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMjc6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm1mM2R1Zmd6NGNocnhua3Q3dW00aXJkdw/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Aston Villa vs Liverpool" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15" group-title="Bia Ôm TV",03:15 31/12 ⚽ Aston Villa vs Liverpool (Vịt Nướng) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3MjIwMzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm9obnlzbmhqbzV5NnpwbHE2cHRvYWptaA.flv
+#EXTINF:-1 tvg-id="" tvg-name="Aston Villa vs Liverpool" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/aston-villa-15" group-title="Bia Ôm TV",03:15 31/12 ⚽ Aston Villa vs Liverpool (Vịt Nướng) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwMzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm9obnlzbmhqbzV5NnpwbHE2cHRvYWptaA/index.m3u8
