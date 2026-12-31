@@ -1,16 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Central Coast Mariners vs Melbourne City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/central-coast-mariners-410" group-title="Bia Ôm TV",15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3NzA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm96b3NpZTM0Z3U1MXZ5ZTdicGhydThhMg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Central Coast Mariners vs Melbourne City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/central-coast-mariners-410" group-title="Bia Ôm TV",15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3NzA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm96b3NpZTM0Z3U1MXZ5ZTdicGhydThhMg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Central Coast Mariners vs Melbourne City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/central-coast-mariners-410" group-title="Bia Ôm TV",15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3NzA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmk3Mmt0eTNnZWp4bGhsaHZzanp2cHEzZQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Central Coast Mariners vs Melbourne City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/central-coast-mariners-410" group-title="Bia Ôm TV",15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3NzA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmk3Mmt0eTNnZWp4bGhsaHZzanp2cHEzZQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Central Coast Mariners vs Melbourne City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/central-coast-mariners-410" group-title="Bia Ôm TV",15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (TÔM CHIÊN) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3NzA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmQ3YjZvcWQxZjN6bnppajcwNW9hbHl6aA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Central Coast Mariners vs Melbourne City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/central-coast-mariners-410" group-title="Bia Ôm TV",15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (TÔM CHIÊN) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3NzA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmQ3YjZvcWQxZjN6bnppajcwNW9hbHl6aA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Al Ettifaq vs Al-Fayha" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ettifaq-10010" group-title="Bia Ôm TV",20:10 31/12 ⚽ Al Ettifaq vs Al-Fayha (BIA LẠC ĐÀ) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3Nzg4NTM6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOnBtMzQ1d3ptZ2hrcm53dXYwM2luaGJzOQ.flv
 #EXTINF:-1 tvg-id="" tvg-name="Al Ettifaq vs Al-Fayha" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-ettifaq-10010" group-title="Bia Ôm TV",20:10 31/12 ⚽ Al Ettifaq vs Al-Fayha (BIA LẠC ĐÀ) [hls]
