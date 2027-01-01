@@ -1,16 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Western Sydney Wanderers vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/western-sydney-wanderers-1264" group-title="Bia Ôm TV",15:00 01/01 ⚽ Western Sydney Wanderers vs Macarthur (NEM NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3Njg6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmdqbXVmdXUyMGllNXh4MHY3dnE4Nno0MQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Western Sydney Wanderers vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/western-sydney-wanderers-1264" group-title="Bia Ôm TV",15:00 01/01 ⚽ Western Sydney Wanderers vs Macarthur (NEM NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3Njg6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmdqbXVmdXUyMGllNXh4MHY3dnE4Nno0MQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Western Sydney Wanderers vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/western-sydney-wanderers-1264" group-title="Bia Ôm TV",15:00 01/01 ⚽ Western Sydney Wanderers vs Macarthur (HÀU NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3Njg6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmFobmlqbWNmZHJ6cjlkemczMmFxMWxkYQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Western Sydney Wanderers vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/western-sydney-wanderers-1264" group-title="Bia Ôm TV",15:00 01/01 ⚽ Western Sydney Wanderers vs Macarthur (HÀU NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3Njg6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmFobmlqbWNmZHJ6cjlkemczMmFxMWxkYQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Western Sydney Wanderers vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/western-sydney-wanderers-1264" group-title="Bia Ôm TV",15:00 01/01 ⚽ Western Sydney Wanderers vs Macarthur (ASAHI) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3NTg3Njg6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnQybWVoZDNuOXNuZXozdnIyOGEzZG1tZg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Western Sydney Wanderers vs Macarthur" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/western-sydney-wanderers-1264" group-title="Bia Ôm TV",15:00 01/01 ⚽ Western Sydney Wanderers vs Macarthur (ASAHI) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3Njg6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnQybWVoZDNuOXNuZXozdnIyOGEzZG1tZg/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Millwall FC vs Wolverhampton Wanderers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/millwall-64" group-title="Bia Ôm TV",19:30 01/01 ⚽ Millwall FC vs Wolverhampton Wanderers (Vịt Nướng) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3Mjg4NzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnU4ZnA1anhnODhpeDg3ajdreTZqd2ptdg.flv
 #EXTINF:-1 tvg-id="" tvg-name="Millwall FC vs Wolverhampton Wanderers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/millwall-64" group-title="Bia Ôm TV",19:30 01/01 ⚽ Millwall FC vs Wolverhampton Wanderers (Vịt Nướng) [hls]
@@ -19,18 +7,10 @@ https://cdnhls.xbdbotv.live/live/MTk3Mjg4NzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnU
 https://cdnflv.xbdbotv.live/live/MTk3Mjg4NzM6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOmtucjRnbWhkeWFsMXczbzlibHA2bHBrdw.flv
 #EXTINF:-1 tvg-id="" tvg-name="Millwall FC vs Wolverhampton Wanderers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/millwall-64" group-title="Bia Ôm TV",19:30 01/01 ⚽ Millwall FC vs Wolverhampton Wanderers (BIA LẠC ĐÀ) [hls]
 https://cdnhls.xbdbotv.live/live/MTk3Mjg4NzM6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOmtucjRnbWhkeWFsMXczbzlibHA2bHBrdw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Millwall FC vs Wolverhampton Wanderers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/millwall-64" group-title="Bia Ôm TV",19:30 01/01 ⚽ Millwall FC vs Wolverhampton Wanderers (ASAHI) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Mjg4NzM6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om92ZG9zOXVibHp4dmZ6cG4zdDIwbGU4YQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Millwall FC vs Wolverhampton Wanderers" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/millwall-64" group-title="Bia Ôm TV",19:30 01/01 ⚽ Millwall FC vs Wolverhampton Wanderers (ASAHI) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Mjg4NzM6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Om92ZG9zOXVibHp4dmZ6cG4zdDIwbGU4YQ/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Abha vs Al Fateh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/abha-5618" group-title="Bia Ôm TV",19:50 01/01 ⚽ Abha vs Al Fateh (HÀU NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3Nzg4NTQ6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnJqcGp6NGRyazV0cjdoYW5xY2x1bmw0NA.flv
 #EXTINF:-1 tvg-id="" tvg-name="Abha vs Al Fateh" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/abha-5618" group-title="Bia Ôm TV",19:50 01/01 ⚽ Abha vs Al Fateh (HÀU NƯỚNG) [hls]
 https://cdnhls.xbdbotv.live/live/MTk3Nzg4NTQ6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnJqcGp6NGRyazV0cjdoYW5xY2x1bmw0NA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="NEOM SC vs Al Ahli" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/neom-sc-17730" group-title="Bia Ôm TV",21:00 01/01 ⚽ NEOM SC vs Al Ahli (TIGER) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3Nzg4Mzg6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnJyYXNwdW1xejB6cmwwcmpoNGM1azN3bw.flv
-#EXTINF:-1 tvg-id="" tvg-name="NEOM SC vs Al Ahli" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/neom-sc-17730" group-title="Bia Ôm TV",21:00 01/01 ⚽ NEOM SC vs Al Ahli (TIGER) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3Nzg4Mzg6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnJyYXNwdW1xejB6cmwwcmpoNGM1azN3bw/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Middlesbrough FC vs Preston North End" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/middlesbrough-7" group-title="Bia Ôm TV",22:00 01/01 ⚽ Middlesbrough FC vs Preston North End (NEM NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3Mjg4NzQ6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Ond1ZG9hZ2VzYTV0OTliNHlnd2xjajlnNg.flv
 #EXTINF:-1 tvg-id="" tvg-name="Middlesbrough FC vs Preston North End" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/middlesbrough-7" group-title="Bia Ôm TV",22:00 01/01 ⚽ Middlesbrough FC vs Preston North End (NEM NƯỚNG) [hls]
@@ -51,6 +31,10 @@ https://cdnhls.xbdbotv.live/live/MTk3Nzg4NDQ6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOml
 https://cdnflv.xbdbotv.live/live/MTk3Nzg4NDQ6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOmx5bTJidHNidDd4YjFxdWxldWRiNDViNA.flv
 #EXTINF:-1 tvg-id="" tvg-name="Al Nassr vs Al Hilal" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-nassr-2506" group-title="Bia Ôm TV",23:30 01/01 ⚽ Al Nassr vs Al Hilal (BIA LẠC ĐÀ) [hls]
 https://cdnhls.xbdbotv.live/live/MTk3Nzg4NDQ6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOmx5bTJidHNidDd4YjFxdWxldWRiNDViNA/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Burnley vs Sheffield United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/burnley-27" group-title="Bia Ôm TV",00:30 02/01 ⚽ Burnley vs Sheffield United (TIGER) [flv]
+https://cdnflv.xbdbotv.live/live/MTk3Mjg4NzY6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnE1bnRxaWtsZ3R2cWtvamZ2bnA4M3dwdg.flv
+#EXTINF:-1 tvg-id="" tvg-name="Burnley vs Sheffield United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/burnley-27" group-title="Bia Ôm TV",00:30 02/01 ⚽ Burnley vs Sheffield United (TIGER) [hls]
+https://cdnhls.xbdbotv.live/live/MTk3Mjg4NzY6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnE1bnRxaWtsZ3R2cWtvamZ2bnA4M3dwdg/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Burnley vs Sheffield United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/burnley-27" group-title="Bia Ôm TV",00:30 02/01 ⚽ Burnley vs Sheffield United (HÀU NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3Mjg4NzY6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOmh2bDZnY2U1anRuMXV4ZDJ5Z20xMXNiNA.flv
 #EXTINF:-1 tvg-id="" tvg-name="Burnley vs Sheffield United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/burnley-27" group-title="Bia Ôm TV",00:30 02/01 ⚽ Burnley vs Sheffield United (HÀU NƯỚNG) [hls]
