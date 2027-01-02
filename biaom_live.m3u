@@ -1,28 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="" tvg-name="Cagliari vs Genoa" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cagliari-585" group-title="Bia Ôm TV",18:30 02/01 ⚽ Cagliari vs Genoa (ASAHI) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MTM0NTY6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmtxMm04eDE5MDQzbHFkd3MyM3BuaHVmYg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Cagliari vs Genoa" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cagliari-585" group-title="Bia Ôm TV",18:30 02/01 ⚽ Cagliari vs Genoa (ASAHI) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MTM0NTY6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmtxMm04eDE5MDQzbHFkd3MyM3BuaHVmYg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Brighton & Hove Albion vs Manchester United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brighton-hove-albion-78" group-title="Bia Ôm TV",19:30 02/01 ⚽ Brighton & Hove Albion vs Manchester United (NEM NƯỚNG) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwMjA6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Oms1YTZ6eXVjNHV6NmRqdTFvZmpkN3B2cg.flv
-#EXTINF:-1 tvg-id="" tvg-name="Brighton & Hove Albion vs Manchester United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brighton-hove-albion-78" group-title="Bia Ôm TV",19:30 02/01 ⚽ Brighton & Hove Albion vs Manchester United (NEM NƯỚNG) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwMjA6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Oms1YTZ6eXVjNHV6NmRqdTFvZmpkN3B2cg/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Brighton & Hove Albion vs Manchester United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brighton-hove-albion-78" group-title="Bia Ôm TV",19:30 02/01 ⚽ Brighton & Hove Albion vs Manchester United (Vịt Nướng) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwMjA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnNvY2gwbWhkMGI0enc2OXAzcnNrY2w4cA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Brighton & Hove Albion vs Manchester United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brighton-hove-albion-78" group-title="Bia Ôm TV",19:30 02/01 ⚽ Brighton & Hove Albion vs Manchester United (Vịt Nướng) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwMjA6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnNvY2gwbWhkMGI0enc2OXAzcnNrY2w4cA/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Brighton & Hove Albion vs Manchester United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brighton-hove-albion-78" group-title="Bia Ôm TV",19:30 02/01 ⚽ Brighton & Hove Albion vs Manchester United (TÔM CHIÊN) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MjIwMjA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnJrYTJnenVtMDJhM25iMWdrdTc5ZzM1bw.flv
-#EXTINF:-1 tvg-id="" tvg-name="Brighton & Hove Albion vs Manchester United" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brighton-hove-albion-78" group-title="Bia Ôm TV",19:30 02/01 ⚽ Brighton & Hove Albion vs Manchester United (TÔM CHIÊN) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwMjA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnJrYTJnenVtMDJhM25iMWdrdTc5ZzM1bw/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Rayo Vallecano vs Atlético Madrid" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/rayo-vallecano-377" group-title="Bia Ôm TV",20:00 02/01 ⚽ Rayo Vallecano vs Atlético Madrid (BIA LẠC ĐÀ) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MzI1NjY6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOndqZjV4dHNkZDdvNnJoMDI5czludmp0dQ.flv
-#EXTINF:-1 tvg-id="" tvg-name="Rayo Vallecano vs Atlético Madrid" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/rayo-vallecano-377" group-title="Bia Ôm TV",20:00 02/01 ⚽ Rayo Vallecano vs Atlético Madrid (BIA LẠC ĐÀ) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MzI1NjY6cjV5MGNqYzdkYmlmODZta3ptbGczZGdlOndqZjV4dHNkZDdvNnJoMDI5czludmp0dQ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Fiorentina vs Lazio" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fiorentina-109" group-title="Bia Ôm TV",21:00 02/01 ⚽ Fiorentina vs Lazio (ASAHI) [flv]
-https://cdnflv.xbdbotv.live/live/MTk3MTM0NTQ6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Omkxa2E1enV5YTJndjRoYnZ5YzJ0NTB4bA.flv
-#EXTINF:-1 tvg-id="" tvg-name="Fiorentina vs Lazio" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fiorentina-109" group-title="Bia Ôm TV",21:00 02/01 ⚽ Fiorentina vs Lazio (ASAHI) [hls]
-https://cdnhls.xbdbotv.live/live/MTk3MTM0NTQ6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Omkxa2E1enV5YTJndjRoYnZ5YzJ0NTB4bA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Liverpool vs Coventry City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/liverpool-8" group-title="Bia Ôm TV",22:00 02/01 ⚽ Liverpool vs Coventry City (NEM NƯỚNG) [flv]
 https://cdnflv.xbdbotv.live/live/MTk3MjIwMTc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmJudW5sbG50bHBiZmk4ZTRiMjA3cGhpZQ.flv
 #EXTINF:-1 tvg-id="" tvg-name="Liverpool vs Coventry City" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/liverpool-8" group-title="Bia Ôm TV",22:00 02/01 ⚽ Liverpool vs Coventry City (NEM NƯỚNG) [hls]
